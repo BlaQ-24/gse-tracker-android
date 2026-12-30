@@ -1,0 +1,830 @@
+--------- beginning of main
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.security [CONTEXT service_id=204 ]
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.security
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:02:23.805  5575  8907 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: SPOT API unavailable. [CONTEXT service_id=247 ]
+12-30 15:02:23.814  5675  5675 W MdmInitializer: aare: None of the queried APIs are available. Spot.API: ConnectionResult{statusCode=API_UNAVAILABLE, resolution=null, message=null}
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at aasq.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at aava.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at aava.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at aava.onConnectionFailed(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at abnk.gU(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at abmo.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at abmf.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at abmi.handleMessage(:com.google.android.gms@231818047@23.18.18 (190800-535401451):29)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at avye.ll(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at avye.dispatchMessage(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at android.os.Looper.loop(Looper.java:294)
+12-30 15:02:23.814  5675  5675 W MdmInitializer: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-30 15:02:23.818  5675  8911 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.819  5675  8911 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.819  5675  8977 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.825  5675  8977 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.chromesync [CONTEXT service_id=204 ]
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.chromesync
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:02:23.831  5575  8907 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:02:23.836  5675  5722 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-30 15:02:23.837  5675  5722 E Pay     : [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+12-30 15:02:23.852  5675  8977 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.852  5675  8929 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.852  5675  8915 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.854  5675  8927 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.autofill [CONTEXT service_id=204 ]
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.autofill
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:02:23.861  5575  8907 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:02:23.882  5675  8927 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.883  5675  8927 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.883  5675  8929 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.885  5675  8928 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.games [CONTEXT service_id=204 ]
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.games
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:02:23.894  5575  8988 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.playlog.uploader [CONTEXT service_id=204 ]
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.playlog.uploader
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:02:23.898  5575  8990 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:02:23.910  5675  8911 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.910  5675  8928 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.910  5675  8911 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.912  5675  8999 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.smartdevice [CONTEXT service_id=204 ]
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.smartdevice
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:02:23.920  5575  8988 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.icing.mdd#com.google.android.gms [CONTEXT service_id=204 ]
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.icing.mdd#com.google.android.gms
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:02:23.955  5575  8910 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.phenotype [CONTEXT service_id=204 ]
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.phenotype
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:02:23.957  5575  8910 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.westworld [CONTEXT service_id=204 ]
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.westworld
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:02:23.960  5575  8989 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms [CONTEXT service_id=204 ]
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:02:24.014  5575  8931 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.maps#com.google.android.gms [CONTEXT service_id=204 ]
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.maps#com.google.android.gms
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:02:24.022  5575  8989 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:1012)
+--------- beginning of system
+12-30 15:02:28.819   519  2482 W ProcessStats: Tracking association SourceState{919b34c com.google.android.gms.persistent/10131 BFgs #14535} whose proc state 4 is better than process ProcessState{7594934 com.google.android.gms/10131 pkg=com.google.android.gms} proc state 6 (673 skipped)
+--------- beginning of kernel
+12-30 15:02:32.161     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+12-30 15:02:33.773  5675  9083 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-30 15:02:33.781  5675  9083 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-30 15:02:33.819  5675  9083 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-30 15:02:33.823  5675  9083 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk Binary XML file line #15
+12-30 15:02:33.832  5675  9081 W Vision  : Request for optional module download of ocr failed. Request again.
+12-30 15:02:33.832  5675  9081 W Vision  : Would have logged:
+12-30 15:02:33.832  5675  9081 W Vision  : # dsae@37884fe7
+12-30 15:03:00.040   830   830 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-30 15:03:08.880  5675  9383 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-30 15:03:08.887  5675  9383 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-30 15:03:08.892  5675  9382 W Vision  : Request for optional module download of ocr failed. Request again.
+12-30 15:03:08.892  5675  9382 W Vision  : Would have logged:
+12-30 15:03:08.892  5675  9382 W Vision  : # dsae@37884fe7
+12-30 15:03:32.161     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+12-30 15:04:00.040   830   830 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-30 15:04:02.284  1719  2561 W SearchServiceCore: Abort, client detached.
+12-30 15:04:02.290   519  2105 W JobScheduler: Job didn't exist in JobStore: 59e732b #u0a132/-49 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+12-30 15:04:02.293  5675  7184 E constellation: [api_verify_phone_operation] Failed to generate Client Signature
+12-30 15:04:02.293  5675  7184 E constellation: acwp: Stored private key deleted
+12-30 15:04:02.293  5675  7184 E constellation: 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:04:02.293  5675  7184 E constellation: 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 15:04:02.293  5675  7184 E constellation: 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-30 15:04:02.293  5675  7184 E constellation: 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+12-30 15:04:02.293  5675  7184 E constellation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 15:04:02.293  5675  7184 E constellation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-30 15:04:02.293  5675  7184 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:04:02.293  5675  7184 E constellation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:04:02.293  5675  7184 E constellation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 15:04:02.293  5675  7184 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:04:02.293  5675  7184 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:04:02.293  5675  7184 E constellation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:04:02.293  5675  7184 E constellation: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:04:02.293  2939  3091 W DialerVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.VerifiedNumberProvider.lambda$getConstellationResponse$1:155 Failed to get constellation token.
+12-30 15:04:02.293  2939  3091 W DialerVerifiedNumberProvider: nkq: 5004: 
+12-30 15:04:02.293  2939  3091 W DialerVerifiedNumberProvider: 	at nov.au(PG:1)
+12-30 15:04:02.293  2939  3091 W DialerVerifiedNumberProvider: 	at nnf.g(PG:2)
+12-30 15:04:02.293  2939  3091 W DialerVerifiedNumberProvider: 	at npo.a(Unknown Source:2)
+12-30 15:04:02.293  2939  3091 W DialerVerifiedNumberProvider: 	at npy.dm(PG:9)
+12-30 15:04:02.293  2939  3091 W DialerVerifiedNumberProvider: 	at ncz.onTransact(PG:4)
+12-30 15:04:02.293  2939  3091 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-30 15:04:02.293  2939  3091 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-30 15:04:02.307  5675  9842 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-30 15:04:02.309  5675  9842 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-30 15:04:02.310  5675  9837 W Vision  : Request for optional module download of ocr failed. Request again.
+12-30 15:04:02.310  5675  9837 W Vision  : Would have logged:
+12-30 15:04:02.310  5675  9837 W Vision  : # dsae@37884fe7
+12-30 15:04:02.316  2939  3057 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5004
+12-30 15:04:23.686  4281  4347 E Capacitor: Failed to connect to dev.kwayisi.org/[2607:9d00:2000:315::929c:1d3]:443
+12-30 15:04:29.295  1546  1631 W TimedProcessReaper: Memory state is: 400
+12-30 15:04:29.295  1546  1631 W TimedProcessReaper: Killing process to refresh configuration
+12-30 15:04:29.312  4101  4218 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-30 15:04:31.195  4281  4348 E Capacitor: Failed to connect to dev.kwayisi.org/[2607:9d00:2000:315::929c:1d3]:443
+12-30 15:04:32.161     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+12-30 15:04:37.203  4281  4353 E Capacitor: Failed to connect to dev.kwayisi.org/[2607:9d00:2000:315::929c:1d3]:443
+12-30 15:04:37.211  4281  4347 D Capacitor: Handling CapacitorHttp request: https://localhost/_capacitor_http_interceptor_?u=https%3A%2F%2Fapi.github.com%2Fzen
+12-30 15:04:37.795  4281  4354 W chromium: [WARNING:jni_string.cc(31)] ConvertJavaStringToUTF8 called with null string.
+12-30 15:04:37.807  4281  4347 D Capacitor: Handling CapacitorHttp request: https://localhost/_capacitor_http_interceptor_?u=https%3A%2F%2Fdev.kwayisi.org%2Fapis%2Fgse%2Flive
+12-30 15:05:00.052   830   830 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-30 15:05:09.843  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:05:09.845  4281  4281 V Capacitor: callback: 56514547, pluginId: Filesystem, methodName: writeFile, methodData: {"path":"GSE Tracker\/smoke.txt","data":"aGVsbG8=","directory":"DOCUMENTS","recursive":true}
+12-30 15:05:09.855  1665  6618 W MediaProvider: isAppCloneUserPair for user 0: false
+12-30 15:05:09.856  1665  6618 W MediaProvider: isAppCloneUserPair for user 0: false
+12-30 15:05:09.865  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"uri":"file:///storage/emulated/0/Documents/GSE%20Tracker/smoke.txt"}
+12-30 15:05:09.902  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:05:09.909  4281  4281 V Capacitor: callback: 56514548, pluginId: Filesystem, methodName: writeFile, methodData: {"path":"GSE Tracker\/GSE_Portfolio_Backup_2026-12-30.gsebackup","data":"R1NFVkFVTFQxCgAAAnh7ImZtdCI6ImdzZS1iYWNrdXAiLCJ2IjoxLCJpZCI6IlhzT0pFZzRvTmVGaDFVaWMiLCJleHBvcnRlZEF0IjoiMjAyNi0xMi0zMFQxNTowNTowOS44OTRaIiwiYXBwIjoiMTMuMS4wIiwicHciOnsiaXRlciI6NjAwMDAwLCJzYWx0IjoiUzFUa3RTMlFTL1BLeEJGYml5TDlhdz09IiwiaXYiOiIvNm9VMFJOd05KNkNKemhoIiwiY3QiOiJJNGlMUk04VU1CSFlKMWdzaU9hckswZWdrVDFvN0RSalYzYmhXdDBiRnRLb0oxTjM0SG8wMWFQcm5yUThodVhEIn0sInJrIjp7Iml0ZXIiOjYwMDAwMCwic2FsdCI6InE3NTdZR1VGV0MzcXBaTFpJNHpjS1E9PSIsIml2IjoiSjc4YUd4UVZFOFNoMGFDaCIsImN0IjoiaXBxYVkyUnROc0JybkVDWGdqZVBaZUVpMm4vSWZMNSt2N0Q5Y2tTbnU5RlBoc21ZVXUvOEtybncydTBaUk5lViJ9LCJpbmZvIjp7Iml2IjoiL0JEL0tKNmtTZm55TDJ5ayIsImN0IjoidzA0ZjlvU2puMmI0anlac2IyMjFITmJJS0k3a21PN3BncVZ1R0ZNOUxTME9mZ24vTmVKRE9HbU96M0h3bnZCYTZOTStnNjBvMHR2aWxGMmhTSXBLVDcwN1dxYnlVS2FOaHB6UVI3b0U3UVRpOUc0Lzd3dmNqdVBQZDBKWWJpTVpBN295c25LZkVxSEFXQW5TVFRoekc2d2tmZDZDZnhOLyt2cDVZdGFITE9pMGpoekRCMzJjR1hSaCJ9faYr7YZc+sWZYw1rcUTfZo99Bd6Vzb0IuO+YkWFCtryVdPNDJO+kTQlNUVakPsYmg5izWZgZNDAe59nYko19zPFvrnm3jNRne1S9TFL\/e9msVB1PTl1inMtbY6GfSggbbUJOc1HixrabgaRug6yHBd5fmdg\/2QBSIPneOF414+E3PC0ihJ8szChFzb7oIBFQ6n9JsVLThL7Q4Iaghr0P023hmF+vwVYPNGe99cxrQae+jv3J53gkyf8\/cKMX51L1\/i\/1Cnauh6apkuP0HXWy3KPCEXhXz3NkcLCJanxxRXGR0wmDmvfXFDpvPeyrLYqW9GTm\/FugfBQMJ3Zc0lXxiRt++BJd\/n82HvPj+AtqRP98u6iiEEYP22ZBsmIOXdLcMED0CicsVdscILb\/7FG4DZwmgDkzgZSfnzbueR1qWmK3kz2D5E8Aeipvmk46OSg\/iPMvfRgUt1XFMH2ThZ957PG9\/iOCJ\/Nmh+N7V2KaDzExOAbhI4ykwsXnNky6k7\/1Gk8+dcxD\/nn0hAcZumq9X8EABQdtHox0L+qTyqZ1kF\/esypBiUFSjmIw7v0dm\/TBJQL7H0s15KIZqhCofVgBRxuiAqtUG\/z4t6Smsw2Elk9lzKUeki+rcWCE1rl4l3Jr1gY1q6JyUOrsUf6trEbspYSkEwnJNibdPV4mgz3wdgUAChpXgVYkhkUN6hzfJ5xvsH13uEkw9X+sEkyc9XhCPVsnkqWTPBf2rYod12Z4ttBL+SU\/Ef411wJHBDUHPjrS2OJIPBANbmogy2H1kuAXdEoXy47TTlrrS\/gohSLGZ8eOYLbQ1vfXWCT9mlJk44FzPf8F5syncDiO1QDvdCtR0wefmBp2H1PR5sJsj20ySNmMyiFVSwnxw228UpM5QthvAoL171tULxLKEzJt\/qHApp828zvNK5c50T\/hJ2MPjLcvOx\/JY2JChwoepZBrvNO\/tEmlbNoNpQS2QqmMcuuLVnQ9611MwR8iExkV5GbLNCSrzxqgreuPydujXTwCxSC0YbLlvKZlpqr5gBOHVNQgJ17DXoMrNuqK+crELU8S1Qtz4zs+BFHrPOaG3TWAfyKXXVJKllsSVIbdrdTBs68YgUbJjBRPYGpZonhe087AEXxMbCTL3dxI4zpO+vJc9iAFcPDQWsc9qEoL8tfxEvFzjKVE9idCMnjY7nqQdGWX8xfifsWzGtO452gFgkXzqv8N\/TT+gXMhaVggorNrQrtxhkVU5aKV6gQsXG1VKHukmU9sE\/sr99ijlKib5fJVVaH36Ntiw5EEx2S+2sPk8JNgKLQNzPzUSmoypeqllCC3syhxE8kIbK6oNaqVNEUUEmpDt2C2RPzkE5mPW6NVaIixqrLbKTRoZvf\/fOe0+GdBjLT4s9wR5W50R5hkiDbjRcUEbzi9QlJrTNEpE25OnBUGzgtDEtr6EMQWZ\/3Ft2CaMCAKPMvbiy7hVGgP5sW2X6kbRz42z2nBNDYdzDSX+X+fN\/7HDtajlWJXPE931s795y1XHyiXwO6OGa96RL8REg3GvJYqPFoAPet7IgwZ5VAXDypfVTe9icrbDBfgbVArguH2KBk+Ha\/vv01h0vePBNjTwk86AF995FlPINo9gFrLFsrhxXdEmiVPeeTQywYglwYpuIYskS3TorQYkcCWopHdJLjW7Jr87sWVklh2GOlddd64wC6tw\/q18IWhFXUulqp2q+uECCiQMBWAJ\/7wqxo\/ug3yNNaFDXlM1dAqmwYfMd2c9IHe8rsh0LkxpXdLXOPpTm0CyA\/Uv61wajY34BK74eF6uvK+Ds8uMyMTwt2hWr0bLFKVqGTzMxqIqhDkNaoUVBj1KYXQTCISXGr17zqQTga58rYIlt+GWemJEZGo59W\/Js5yIKHhDmmihQctKVnwwjJxlGM0WNuZn4cRtpQaWcHTnZrbgLwt9NGEjb7jgkMDvg0\/nGgHDnHTafQH7uNI6\/2fElKl\/xrLVSuMsoLUxNRWLHbaJ+wPWwWO4yvIpTkbK3JJAUSMEULuWrV1HIsWy+XuMNstrZ0qm5YrEV\/px2hmfiXx+mVa3Cq5\/4mmPn6vXBwVVBcu0qVqQ4JB+jOttwn3jhardLaNrL3kOQzXJj8GPY842sBi4fROjgHKU\/qppHnOQjphg9JQVb7hSNyqBuGuu3zEAvvi3cfPFyS2W+OQQLqxrWThD4+kotA5AwjBLc7wBlbwQxRRoAW2TmV+eyuD8AZnpE39TNZJLWlGDTMTarYHLIltTImUrs1QlH0pFkNXAGvCPAGZBDocTSAcTdJD4OwBL9BT4+4Ao1I10xVrnFQ5a9kVus5VsOWiTs\/EKiYjOHBep5tJjR0pRMjJlQQIyu7zO\/lUuBCOGegAY\/nLJX8fdmleiXeNzc+Yuhubg9lZxJwEZzFtUBHJZx8cXQwizoQRhMlpd+Pq31PSAcqjahD509e6xg1CC81iVvwjlT+IzVGt3aU\/yvcfJYW4LmQ8IMc8ZBXNqbkWbExYwChcMTqbgzxJHmZh\/kJUpDN9k+CwnEmuHAuzhNejtyMQ3XcmiF1n8Xv42oHL2vfRP491cLb8vjoTJ1qtx3GF6GE5VXv0F8wPo8E\/GDhAwKwAyzlzfIOvgoYI2kqJHWh7c5Xb0fguGfPVpUMp0p9KSkcFSCMmiWQI+x5po3uZbFqPMXKetruiZGs5NDrgCikZBAT3Hi\/glIKqTeax98+lja1smb25uoEVda4BbBmpBqeVPI6j7Kpd\/4kuoNYXZF7326djhD+6VH7zOO7e2lWgU20nXL8Q1YSJeNqiur2K6nyHv4D851u+pX4IUIQ8qIuZkifuYoGibkdN3GHKC7PMXIixaFhLEchkdP4z\/PYfWOe8Y213Z7NY\/X0EbIwfra7YJZi3xzIPn6s6W6mrpNBKDrclTyPjnDeiMyr0rAVEDdtOTD1WhzLwPKTDcjdNH4KR5VrTNZVcobpzPnZood9xeCl\/7HZZOM8u1hZFrvCp9qfTi1rlny2R
+12-30 15:05:09.909   519  2136 W ProcessStats: Tracking association SourceState{330480e com.google.android.gms.persistent/10131 ImpBg #14727} whose proc state 6 is better than process ProcessState{7594934 com.google.android.gms/10131 pkg=com.google.android.gms} proc state 14 (181 skipped)
+12-30 15:05:09.923  1665  6011 W MediaProvider: isAppCloneUserPair for user 0: false
+12-30 15:05:09.934  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"uri":"file:///storage/emulated/0/Documents/GSE%20Tracker/GSE_Portfolio_Backup_2026-12-30.gsebackup"}
+12-30 15:05:09.935  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:05:09.937  4281  4281 V Capacitor: callback: 56514549, pluginId: Share, methodName: share, methodData: {"title":"GSE_Portfolio_Backup_2026-12-30.gsebackup","dialogTitle":"Save or send GSE_Portfolio_Backup_2026-12-30.gsebackup","url":"file:\/\/\/storage\/emulated\/0\/Documents\/GSE%20Tracker\/GSE_Portfolio_Backup_2026-12-30.gsebackup"}
+12-30 15:05:10.005   519  1942 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1080x2400 ROTATION_0}
+12-30 15:05:10.007  4281  4281 D Capacitor: App paused
+12-30 15:05:10.018 10415 10415 W .intentresolver: Unexpected CPU variant for x86: x86_64.
+12-30 15:05:10.018 10415 10415 W .intentresolver: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 15:05:10.020 10415 10415 E .intentresolver: Not starting debugger since process cannot load the jdwp agent.
+12-30 15:05:10.061  1719  4050 W LocationOracle: getBestLocation(): no location is available
+12-30 15:05:10.078  1719  2404 W LocationOracle: No location returned by GMS core getLastLocation()
+12-30 15:05:10.080  1719  1719 E A       : onError
+12-30 15:05:10.080  1719  1719 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.cd.g.a.f.e(PG:2)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-30 15:05:10.080  1719  1719 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-30 15:05:10.080  1719  1719 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-30 15:05:10.080  1719  1719 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:05:10.080  1719  1719 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:05:10.080  1719  1719 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-30 15:05:10.080  1719  1719 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-30 15:05:10.080  1719  1719 E A       : 	... 15 more
+12-30 15:05:10.080  1719  1719 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
+12-30 15:05:10.080  1719  1719 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
+12-30 15:05:10.080  1719  1719 E A       : 	... 12 more
+12-30 15:05:10.082  1719  1719 W A       : Failed to sync device settings.
+12-30 15:05:10.089   519   532 W JobScheduler: Job didn't exist in JobStore: 86a6fc9 #u0a132/-353 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+12-30 15:05:10.116 10415 10415 W ChooserActivity: Ignoring intent's EXTRA_TITLE, deprecated in P. You may wish to set a preview title by using EXTRA_TITLE property of the wrapped EXTRA_INTENT.
+12-30 15:05:10.136 10415 10415 W ChooserActions: No data available to copy to clipboard
+12-30 15:05:10.167  5220  5220 W rules.WifiRx: FenceState currentState is not true
+12-30 15:05:10.170  5220  5220 W rules.WifiRx: FenceState currentState is not true
+12-30 15:05:10.188  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:05:10.200 10415 10415 W OpenGLRenderer: Unknown dataspace 0
+12-30 15:05:10.200  4281  4281 V Capacitor: callback: 56514550, pluginId: Filesystem, methodName: writeFile, methodData: {"path":"gse-shadow.json","data":"{\"at\":\"2026-12-30T15:05:10.187Z\",\"vault\":\"{\\\"fmt\\\":\\\"gse-vault\\\",\\\"v\\\":1,\\\"id\\\":\\\"XsOJEg4oNeFh1Uic\\\",\\\"app\\\":\\\"\\\",\\\"createdAt\\\":\\\"2026-12-30T14:56:26.848Z\\\",\\\"clean\\\":true,\\\"pw\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"S1TktS2QS\/PKxBFbiyL9aw==\\\",\\\"iv\\\":\\\"\/6oU0RNwNJ6CJzhh\\\",\\\"ct\\\":\\\"I4iLRM8UMBHYJ1gsiOarK0egkT1o7DRjV3bhWt0bFtKoJ1N34Ho01aPrnrQ8huXD\\\"},\\\"rk\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"q757YGUFWC3qpZLZI4zcKQ==\\\",\\\"iv\\\":\\\"J78aGxQVE8Sh0aCh\\\",\\\"ct\\\":\\\"ipqaY2RtNsBrnECXgjePZeEi2n\/IfL5+v7D9ckSnu9FPhsmYUu\/8Krnw2u0ZRNeV\\\"},\\\"savedAt\\\":\\\"2026-12-30T15:05:09.949Z\\\",\\\"data\\\":{\\\"iv\\\":\\\"nGPNnjtx475Q\/mi9\\\",\\\"ct\\\":\\\"\/niRi53qajI3q+JgxvGOBHXAMeKpwSafbrqIm5h\/N9juwx3Mw2aBSqwE\/cDOp0bGpVLSuYM0czqwyR8kw77z6mFOD0HMDMT3kcuORF\/LLmxHm3ti5dzVcdSZsooPkISTpdzME+Q0zmaswtHQVmEMZe3FUW484v0SUNKBQE9RaNzPuDahOU0Yt1fSJbZIgzdBOTxCEOSpGnSNAwyxiW\/Q8\/dCnT+8Vq0rep0dCz7bpqyYUx2HdNC5o3Z5wCGEwzGddp7I\/louG4KJROUX9abL83kuIYjDJK\/5SKW\/MtTuz2x1GmCnrfF\/caeKDNvJSewcp4wljDeEfONvvn8M+NJmCU2VefQ7s59BTbGWllH\/NXRbKyhqMpxRyzWrnsmsUPr6Q8YzEqhKr8ALJ9R1+0eabiewBrkcto3JA\/mpn28nsKoUhbkbu3EXoyxK5HzR0\/ojigm417LWM+RXk20lbkX1ZTxrgCdmNb+3EOW6ehDWoxlHKECjzP3eVouk6Wj152bS6KPei5z\/UQ08WEOJhlXOKTfrJsuAJ7N2OvY3tLYaPQbv55Uca8GJveWav1c4ItrEnKDo9AVAei9poKxH+gxwXV8yuIG2cOPSKgRfZ+RX5Tua7DWoou8DgE52yXfGeeusvBjFZSg66ehv29qIX9xqqKI3Gjc7uU8e3bFF9UfMsU\/4dCY3P4hUQw4yXLGti35wqfcdOCHL2HEQANZwCQGqU5XvMYIdCg7j972bTufInvUd1GIgUVH6mqPLY0TGbe\/iRQJgh5vVTHgpYm9aTtn1RQCODByz+s\/YO4kU\/ZnImReMEtRiA4zFO4SpBFmiAv81MOUi6vfS60FZA8hBs0JPl18OeRK9sVCc+serxs92vnhTTUZcO3sg9U\/7JOFfM2vN+nVWB2mwhNL0snn8Ds3jzFl6+06pTqDxqsWGur7Y1v2g7Qc27Xej4kMQoGim44loYQ1Wg191xItEuHF4P4UeUV5T6qg5pw9bWQCCyMChzlqecdVxpmc2bkLiSznHKrt5Q83xsXsZNjtxrZgiD8FnGGdcUn7VyaLuh1qw5ugX+jj1PMkAyfPEWu0+6zE9ouYpDUbKXiyGCKG1t\/Pg6+KOvaiY83qBoTbQkRfsmujari9S39OoAnNv9LsfVqeAKSZmDa0+e60aOi9\/m13BH8j4PMUH4Wk7goF15vV2Qo8Y5ADerLghVXdSRNqrc89Btw\/MVjmV384VTnTYAmutm7U2WFkx\/OFEmvgked2h5B78YPigl1nJrcp\/2AmdZ3AKTVrKtu0h0A\/fetcu3unEHJudWqQyrFAnIAdXYlfVgXxBotYdFAaDuUU4WB3HF2HsID55G9GWA+I8tmFhkSjDLnvBaS2bmECeEsOQlqkBYxDBwUFQXB4uGlDLD6dop7gM+Slopxd3Ho400fJqHlbMjIHzysXGAoGrRFuylztWV\/rZztbljyA7uxpAzgV2B3\/YUs3YfXvIL6qyPafdaU76rbAXF+QInzrBwEAeXWw7vPeUoEpEx++ymYGWEEhD4cC6DHanvme6I03wiNEPTt8lyRCqyfw+5nMzjNL5UogNBCBMms7lZ4\/61OjdANWdXiI0nW7g9\/7rU02w02Ppsr3+IcdGocOZRdvjEkLAwYTUKOgjloPGmjgsadheZlJue6r+4HMhVZkqfLFBQZtFdilCNxr4iyIWhhTZ3aP4zCSdlR1YtQXZ03V3x4dxLD44Q\/dydwPOZ9wfZL5I2YfXI7R8JS5imM1mym2erLU5VFhE0aT1D\/UslkREzi8VebFs4Dn2WQbPPEgG7MwR\/+BEXp1VF7SxU6+R\/awBP3HtciJnAhlDnLgJeRkTWoq7GPmNimTdzOXJ1JuKrdLnQyNSsVxLvQ7gklOqhX5\/1rPMEWgLBkCz6aOvCA+vymEqBOSu+BO9x8IgBjqhZpXaal6kG2x8vPngftorXsmyoSxge5AXPtuS3TAp9zvOJKSskNQyx\/k22O08TwVAqdFIs3\/INAwECIg4DjGvFgHX8txUlX3z9fNUhbAwbdYThLImgPE+cynbQ6JFzNgY17OGdZxoZQbGFb39iEYurxexDC80qp3U+VOzZ6drjBDjA7s5pVtHC3E+9AhMHkAigGwZiyRPoyTz41tv8EYpFvcYg3pJ48i3ejJbkOBUtStF8ElV3YUVs5O\/w0t3x0mntCUIQ5V31R5RkRTJeOWf7Q+aFqdhzVYaXT959CEXPlDVBa6IyiTaVBo51cYemFbhv84r2kKH3xrAFrZPg2Ot20FMv1XLr3cIHlznSRKPeRf7ksmVSZAF1wAVd6GMerIcrh9Kk02mSb429R51GE48saqt0J9xKVxkTKQtzUEV7pFVNQPepNLZGC4nPblU5cCG6bzU21rwUOfOm7lzqLNzzJzaHV2kJ9ypgiMIQvdLjBnmY0615\/phC3+JmMe7R9y2HYpk93dlJH5zL4ln1nF\/vOSvTp\/i1wUn8erjQNwuTKNN+EEOsx7uPtxNb2T3CijOU8D\/57bYYBP1yavgGhb6YmPNH5g5DcJPD\/SOdB9FIICii0XTIPPUQXfwOUeLgzf8K1P+pAZnQOK05pRVC52WlG2ncUHS1Ns5IiP7PVZ1yO1Nyh0mz1fWkIUEHwRHOsiSfFfSD91ftYchbPBg6oWK4bEaSKS61yAajvfKIpMzijHsTnWwGqItbixb4kG+Gbr3B0tAD+B9s43zNpR16YWpRxL8lBl9vwaSQPlHn\/M7Zx6XuoFUrG9o9DC3Dkqy4Qnr6Tdgnt\/I8Jo68KlrliDOLVrDoV77p6\/CNLRP1su+CjN7ykSTJasRfzesb64r+dJZpQAxRfs\/9j+\/kwt88EyxDGGoGTBRoX+23\/krYtEVONhxHGv5SDpTQZbCHcKiKZ2Khl3XJXNi2gpxwA9lKyz9uEvGxy6kPwiFzzuThuYc9lVSaVmeXgx0TzbXWxFw5yhQJDsbGG1vr+jxf3TxW89aK89gJ1HGRuO2\/Uips1LWwlzeR4iJCNP1zbCO1mNwMTiCMyzYA1fpwDQuhfbKEFwFS9Q9zi59H6ONzd7YW2z7NJkedZQNyID9kjLzBVL\/1a9ch2pb+w7UN6LIZcQIOMVVJLPpnb7zJs8Zwu9U82QsGUEsyYym2+lrZP2sSWO8qgT1FwnaN71PktPKRMTiM+s
+12-30 15:05:10.207  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"uri":"file:///data/user/0/com.blaq24.gsetracker/files/gse-shadow.json"}
+12-30 15:05:10.224   399   412 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10092 pid=10415
+12-30 15:05:10.224   399   413 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10092 pid=0
+12-30 15:05:10.224   399   413 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10092 pid=0
+12-30 15:05:10.224   399   413 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10092 pid=0
+12-30 15:05:10.225   399   412 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10092 pid=10415
+12-30 15:05:10.244 10415 10435 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-30 15:05:10.262 10415 10415 W View    : requestLayout() improperly called by androidx.recyclerview.widget.RecyclerView{41e9c94 VFED..... ......ID 0,0-1080,2219 #102047e android:id/resolver_list} during layout: running second layout pass
+12-30 15:05:10.586   519   532 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10092 pid=0
+12-30 15:05:10.586   519   532 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10092 pid=0
+12-30 15:05:10.586   519   532 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10092 pid=0
+12-30 15:05:10.602   830   872 W Looper  : Drained
+12-30 15:05:10.736  5575  8326 W ctxmgr  : [NetworkStateProducer] No state change for network connection context [CONTEXT service_id=47 ]
+12-30 15:05:10.936 10415 10456 W .intentresolver: Long monitor contention with owner DefaultDispatcher-worker-1 (10449) at java.lang.String android.content.res.AssetManager.getResourceTypeName(int)(AssetManager.java:780) waiters=0 in boolean android.content.res.AssetManager.isUpToDate() for 141ms
+12-30 15:05:13.674  1719  8020 W A       : [Download] response code: 400
+12-30 15:05:15.555  5575  8877 W TapAndPay: NfcAdapter is null while obtaining CardEmulation instance. [CONTEXT service_id=79 ]
+12-30 15:05:15.555  5575  8877 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at android.nfc.cardemulation.CardEmulation.getInstance(CardEmulation.java:152)
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at cdoy.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at com.google.android.gms.tapandpay.hce.task.TapAndPayAidRegistrationTaskOperation.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:15.555  5575  8877 W TapAndPay: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:05:15.637  3189  3221 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-30 15:05:15.637  3189  3221 W libc    : Access denied finding property "service.adb.tls.port"
+12-30 15:05:15.635  3189  3189 W binder:3189_4: type=1400 audit(0.0:53): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-30 15:05:15.635  3189  3189 W binder:3189_4: type=1400 audit(0.0:54): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-30 15:05:15.652  5575  5610 W GmsUrlRequestImpl: Content-Type header is overwritten.
+12-30 15:05:15.686  5575  5610 W GLSUser : [AppCertManager] Exception while requesting key: 
+12-30 15:05:15.686  5575  5610 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at dlnv.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at oub.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at otz.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at otu.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at otx.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at lzq.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:05:15.686  5575  5610 W GLSUser : Caused by: avvw: Parse Proto Exception.
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at avxk.onSucceeded(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at jf.onSucceeded(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):0)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at ie.run(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):4)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	... 6 more
+12-30 15:05:15.686  5575  5610 W GLSUser : Caused by: dzfz: Protocol message contained an invalid tag (zero).
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at dzdb.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):13)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at dzha.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):47)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at dzha.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):45)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at dzfd.A(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at dzex.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at dzcx.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at dzcx.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at dzcx.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at avwn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 15:05:15.686  5575  5610 W GLSUser : 	... 9 more
+12-30 15:05:15.962 10540 10540 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:05:15.962 10540 10540 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:05:16.247  4281  4281 D Capacitor: Unable to find a Capacitor plugin to handle requestCode, trying Cordova plugins 83384920
+12-30 15:05:16.251  4281  4281 D Capacitor: Sending plugin error: {"save":false,"callbackId":"56514549","pluginId":"Share","methodName":"share","success":false,"error":{"message":"Share canceled"}}
+12-30 15:05:16.262  4281  4281 D Capacitor: App resumed
+12-30 15:05:16.281 10415 10415 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@5180948
+12-30 15:05:16.292  4281  4281 E Capacitor/Console: File:  - Line 330 - Msg: [object Object]
+12-30 15:05:16.295   519  1890 W InputManager-JNI: Input channel object '5e29e32 com.android.intentresolver/com.android.intentresolver.ChooserActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:05:17.817  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:05:17.868  4281  4281 V Capacitor: callback: 56514551, pluginId: Filesystem, methodName: writeFile, methodData: {"path":"GSE Tracker\/GSE_Portfolio_Report_2026-12-30.xlsx","data":"UEsDBBQAAAAAAAAAAADPciKiPggAAD4IAAAaAAAAeGwvX3JlbHMvd29ya2Jvb2sueG1sLnJlbHM8P3htbCB2ZXJzaW9uPSIxLjAiIGVuY29kaW5nPSJVVEYtOCIgc3RhbmRhbG9uZT0ieWVzIj8+DQo8UmVsYXRpb25zaGlwcyB4bWxucz0iaHR0cDovL3NjaGVtYXMub3BlbnhtbGZvcm1hdHMub3JnL3BhY2thZ2UvMjAwNi9yZWxhdGlvbnNoaXBzIj48UmVsYXRpb25zaGlwIElkPSJySWQxIiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQvMjAwNi9yZWxhdGlvbnNoaXBzL3dvcmtzaGVldCIgVGFyZ2V0PSJ3b3Jrc2hlZXRzL3NoZWV0MS54bWwiLz48UmVsYXRpb25zaGlwIElkPSJySWQyIiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQvMjAwNi9yZWxhdGlvbnNoaXBzL3dvcmtzaGVldCIgVGFyZ2V0PSJ3b3Jrc2hlZXRzL3NoZWV0Mi54bWwiLz48UmVsYXRpb25zaGlwIElkPSJySWQzIiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQvMjAwNi9yZWxhdGlvbnNoaXBzL3dvcmtzaGVldCIgVGFyZ2V0PSJ3b3Jrc2hlZXRzL3NoZWV0My54bWwiLz48UmVsYXRpb25zaGlwIElkPSJySWQ0IiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQvMjAwNi9yZWxhdGlvbnNoaXBzL3dvcmtzaGVldCIgVGFyZ2V0PSJ3b3Jrc2hlZXRzL3NoZWV0NC54bWwiLz48UmVsYXRpb25zaGlwIElkPSJySWQ1IiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQvMjAwNi9yZWxhdGlvbnNoaXBzL3dvcmtzaGVldCIgVGFyZ2V0PSJ3b3Jrc2hlZXRzL3NoZWV0NS54bWwiLz48UmVsYXRpb25zaGlwIElkPSJySWQ2IiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQvMjAwNi9yZWxhdGlvbnNoaXBzL3dvcmtzaGVldCIgVGFyZ2V0PSJ3b3Jrc2hlZXRzL3NoZWV0Ni54bWwiLz48UmVsYXRpb25zaGlwIElkPSJySWQ3IiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQvMjAwNi9yZWxhdGlvbnNoaXBzL3dvcmtzaGVldCIgVGFyZ2V0PSJ3b3Jrc2hlZXRzL3NoZWV0Ny54bWwiLz48UmVsYXRpb25zaGlwIElkPSJySWQ4IiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQvMjAwNi9yZWxhdGlvbnNoaXBzL3dvcmtzaGVldCIgVGFyZ2V0PSJ3b3Jrc2hlZXRzL3NoZWV0OC54bWwiLz48UmVsYXRpb25zaGlwIElkPSJySWQ5IiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQvMjAwNi9yZWxhdGlvbnNoaXBzL3dvcmtzaGVldCIgVGFyZ2V0PSJ3b3Jrc2hlZXRzL3NoZWV0OS54bWwiLz48UmVsYXRpb25zaGlwIElkPSJySWQxMCIgVHlwZT0iaHR0cDovL3NjaGVtYXMub3BlbnhtbGZvcm1hdHMub3JnL29mZmljZURvY3VtZW50LzIwMDYvcmVsYXRpb25zaGlwcy93b3Jrc2hlZXQiIFRhcmdldD0id29ya3NoZWV0cy9zaGVldDEwLnhtbCIvPjxSZWxhdGlvbnNoaXAgSWQ9InJJZDExIiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQvMjAwNi9yZWxhdGlvbnNoaXBzL3dvcmtzaGVldCIgVGFyZ2V0PSJ3b3Jrc2hlZXRzL3NoZWV0MTEueG1sIi8+PFJlbGF0aW9uc2hpcCBJZD0icklkMTIiIFR5cGU9Imh0dHA6Ly9zY2hlbWFzLm9wZW54bWxmb3JtYXRzLm9yZy9vZmZpY2VEb2N1bWVudC8yMDA2L3JlbGF0aW9uc2hpcHMvdGhlbWUiIFRhcmdldD0idGhlbWUvdGhlbWUxLnhtbCIvPjxSZWxhdGlvbnNoaXAgSWQ9InJJZDEzIiBUeXBlPSJodHRwOi8vc2NoZW1hcy5vcGVueG1sZm9ybWF0cy5vcmcvb2ZmaWNlRG9jdW1lbnQvMjAwNi9yZWxhdGlvbnNoaXBzL3N0eWxlcyIgVGFyZ2V0PSJzdHlsZXMueG1sIi8+PFJlbGF0aW9uc2hpcCBJZD0icklkMTQiIFR5cGU9Imh0dHA6Ly9zY2hlbWFzLm9wZW54bWxmb3JtYXRzLm9yZy9vZmZpY2VEb2N1bWVudC8yMDA2L3JlbGF0aW9uc2hpcHMvc2hlZXRNZXRhZGF0YSIgVGFyZ2V0PSJtZXRhZGF0YS54bWwiLz48L1JlbGF0aW9uc2hpcHM+UEsDBBQAAAAAAAAAAAAwD4hr3h0AAN4dAAATAAAAeGwvdGhlbWUvdGhlbWUxLnhtbDw\/eG1sIHZlcnNpb249IjEuMCIgZW5jb2Rpbmc9IlVURi04IiBzdGFuZGFsb25lPSJ5ZXMiPz4NCjxhOnRoZW1lIHhtbG5zOmE9Imh0dHA6Ly9zY2hlbWFzLm9wZW54bWxmb3JtYXRzLm9yZy9kcmF3aW5nbWwvMjAwNi9tYWluIiBuYW1lPSJPZmZpY2UgVGhlbWUiPjxhOnRoZW1lRWxlbWVudHM+PGE6Y2xyU2NoZW1lIG5hbWU9Ik9mZmljZSI+PGE6ZGsxPjxhOnN5c0NsciB2YWw9IndpbmRvd1RleHQiIGxhc3RDbHI9IjAwMDAwMCIvPjwvYTpkazE+PGE6bHQxPjxhOnN5c0NsciB2YWw9IndpbmRvdyIgbGFzdENscj0iRkZGRkZGIi8+PC9hOmx0MT48YTpkazI+PGE6c3JnYkNsciB2YWw9IjFGNDk3RCIvPjwvYTpkazI+PGE6bHQyPjxhOnNyZ2JDbHIgdmFsPSJFRUVDRTEiLz48L2E6bHQyPjxhOmFjY2VudDE+PGE6c3JnYkNsciB2YWw9IjRGODFCRCIvPjwvYTphY2NlbnQxPjxhOmFjY2VudDI+PGE6c3JnYkNsciB2YWw9IkMwNTA0RCIvPjwvYTphY2NlbnQyPjxhOmFjY2VudDM+PGE6c3JnYkNsciB2YWw9IjlCQkI1OSIvPjwvYTphY2NlbnQzPjxhOmFjY2VudDQ+PGE6c3JnYkNsciB2YWw9IjgwNjRBMiIvPjwvYTphY2NlbnQ0PjxhOmFjY2VudDU+PGE6c3JnYkNsciB2YWw9IjRCQUNDNiIvPjwvYTphY2NlbnQ1PjxhOmFjY2VudDY+PGE6c3JnYkNsciB2YWw9IkY3OTY0NiIvPjwvYTphY2NlbnQ2PjxhOmhsaW5rPjxhOnNyZ2JDbHIgdmFsPSIwMDAwRkYiLz48L2E6aG
+12-30 15:05:17.876  1665  2442 W MediaProvider: isAppCloneUserPair for user 0: false
+12-30 15:05:17.896  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"uri":"file:///storage/emulated/0/Documents/GSE%20Tracker/GSE_Portfolio_Report_2026-12-30.xlsx"}
+12-30 15:05:17.896  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:05:17.898  4281  4281 V Capacitor: callback: 56514552, pluginId: Share, methodName: share, methodData: {"title":"GSE_Portfolio_Report_2026-12-30.xlsx","dialogTitle":"Save or send GSE_Portfolio_Report_2026-12-30.xlsx","url":"file:\/\/\/storage\/emulated\/0\/Documents\/GSE%20Tracker\/GSE_Portfolio_Report_2026-12-30.xlsx"}
+12-30 15:05:17.911   519   588 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1080x2400 ROTATION_0}
+12-30 15:05:17.913  4281  4281 D Capacitor: App paused
+12-30 15:05:17.923 10415 10415 W ChooserActivity: Ignoring intent's EXTRA_TITLE, deprecated in P. You may wish to set a preview title by using EXTRA_TITLE property of the wrapped EXTRA_INTENT.
+12-30 15:05:17.924 10415 10415 W ChooserActions: No data available to copy to clipboard
+12-30 15:05:18.010 10415 10435 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-30 15:05:18.054 10415 10415 W View    : requestLayout() improperly called by androidx.recyclerview.widget.RecyclerView{a1d03f8 VFED..... ......ID 0,0-1080,2219 #102047e android:id/resolver_list} during layout: running second layout pass
+12-30 15:05:22.051  5007  5046 W TimedProcessReaper: Memory state is: 125
+12-30 15:05:23.888 10625 10625 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:05:23.888 10625 10625 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:05:24.138  4281  4281 D Capacitor: Unable to find a Capacitor plugin to handle requestCode, trying Cordova plugins 83384920
+12-30 15:05:24.139  4281  4281 D Capacitor: Sending plugin error: {"save":false,"callbackId":"56514552","pluginId":"Share","methodName":"share","success":false,"error":{"message":"Share canceled"}}
+12-30 15:05:24.144  4281  4281 D Capacitor: App resumed
+12-30 15:05:24.204   830   872 W Looper  : Slow dispatch took 48ms wmshell.anim h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@97093b m=0
+12-30 15:05:24.229  4281  4281 E Capacitor/Console: File:  - Line 330 - Msg: [object Object]
+12-30 15:05:24.290   830   862 W Looper  : Slow delivery took 41ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda0@a480b8f m=0
+12-30 15:05:24.290   830   862 W Looper  : Slow dispatch took 45ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda0@a480b8f m=0
+12-30 15:05:24.305 10415 10415 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@676074d
+12-30 15:05:24.329   519  1942 W InputManager-JNI: Input channel object 'a7d12f0 com.android.intentresolver/com.android.intentresolver.ChooserActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:05:24.331   830   862 W Looper  : Drained
+12-30 15:05:26.156  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:05:26.157  4281  4281 V Capacitor: callback: 56514553, pluginId: GsePrint, methodName: print, methodData: {"name":"GSE Portfolio Report 2026-12-30"}
+12-30 15:05:26.168   519   897 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=1080x2400 ROTATION_0}
+12-30 15:05:26.193  4281  4281 D Capacitor: App paused
+12-30 15:05:26.225   519   532 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
+12-30 15:05:26.256  1932  1932 W OpenGLRenderer: Unknown dataspace 0
+12-30 15:05:26.277   399   413 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10103 pid=0
+12-30 15:05:26.277   399   413 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10103 pid=0
+12-30 15:05:26.277   399   413 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10103 pid=0
+12-30 15:05:26.298  1932 10666 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-30 15:05:26.496   519   532 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10103 pid=0
+12-30 15:05:26.496   519   532 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10103 pid=0
+12-30 15:05:26.496   519   532 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10103 pid=0
+12-30 15:05:26.550  5575  5624 W SystemServiceRegistry: No service published for: wifirtt
+12-30 15:05:26.601   519   532 W AlarmManager: Alarms must either supply a PendingIntent or an AlarmReceiver
+12-30 15:05:26.641 10676 10676 W om.android.bips: Unexpected CPU variant for x86: x86_64.
+12-30 15:05:26.641 10676 10676 W om.android.bips: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 15:05:26.648 10676 10676 E om.android.bips: Not starting debugger since process cannot load the jdwp agent.
+12-30 15:05:26.768   519   753 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-30 15:05:26.768   519   753 E WifiStaIfaceAidlImpl: setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-30 15:05:26.898 10696 10696 W dfRenderService: Unexpected CPU variant for x86: x86_64.
+12-30 15:05:26.898 10696 10696 W dfRenderService: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 15:05:26.900 10696 10696 E dfRenderService: Not starting debugger since process cannot load the jdwp agent.
+12-30 15:05:26.911 10702 10702 W .recommendation: Unexpected CPU variant for x86: x86_64.
+12-30 15:05:26.911 10702 10702 W .recommendation: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 15:05:26.914 10702 10702 E .recommendation: Not starting debugger since process cannot load the jdwp agent.
+12-30 15:05:26.958 10696 10696 W SystemServiceRegistry: No service published for: virtualdevice
+12-30 15:05:27.313 10746 10746 W pulationService: Unexpected CPU variant for x86: x86_64.
+12-30 15:05:27.313 10746 10746 W pulationService: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 15:05:27.316 10746 10746 E pulationService: Not starting debugger since process cannot load the jdwp agent.
+12-30 15:05:27.362 10746 10746 W SystemServiceRegistry: No service published for: virtualdevice
+12-30 15:05:27.401  5575 10414 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-30 15:05:27.401  5575 10414 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-30 15:05:27.410  5575  8877 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-30 15:05:27.410  5575  8877 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:05:27.410  5575  8877 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:27.909  5575  8877 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-30 15:05:27.909  5575  8877 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:05:27.909  5575  8877 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: Voilatile gRPC failure INVALID_ARGUMENT: Application credential header not valid. Please fix the client to pass a valid application credential header. [CONTEXT service_id=6 ]
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: enms: INVALID_ARGUMENT: Application credential header not valid. Please fix the client to pass a valid application credential header.
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at enmr.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at abxw.u(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at abxw.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at abxw.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at cyeg.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):27)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at czpd.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:27.938  5575 10414 W GlsClientGrpc: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:05:27.939   519  1942 W AlarmManager: Alarms must either supply a PendingIntent or an AlarmReceiver
+12-30 15:05:29.169   519  3109 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-30 15:05:32.161     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+12-30 15:05:33.921 10813 10813 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:05:33.921 10813 10813 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:05:34.135  1932  1932 E RecyclerView: No adapter attached; skipping layout
+12-30 15:05:34.135  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"done":true}
+12-30 15:05:34.191  4281  4281 D Capacitor: App resumed
+12-30 15:05:34.248  1932  1932 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@7444047
+12-30 15:05:34.252   519   897 W InputManager-JNI: Input channel object 'd2a73e5 com.android.printspooler/com.android.printspooler.ui.PrintActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:05:34.254   519  1890 W WindowManager: Failed looking up window session=Session{4ce85ae 1932:u0a10103} callers=com.android.server.wm.WindowManagerService.windowForClientLocked:6034 com.android.server.wm.Session.setOnBackInvokedCallbackInfo:944 android.view.IWindowSession$Stub.onTransact:1145 
+12-30 15:05:34.263   519   753 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-30 15:05:34.263   519   753 E WifiStaIfaceAidlImpl: setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-30 15:05:34.282   519   588 E IPCThreadState: Binder transaction failure: 713686/29189/-3
+12-30 15:05:37.257   519  3109 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-30 15:05:40.808 10888 10888 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:05:40.808 10888 10888 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:05:43.572 10911 10911 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:05:43.572 10911 10911 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:05:46.348 10934 10934 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:05:46.349 10934 10934 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:05:49.123 10961 10961 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:05:49.124 10961 10961 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:05:51.875 10984 10984 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:05:51.875 10984 10984 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:05:54.640 11007 11007 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:05:54.640 11007 11007 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:05:56.553   519  1890 W AlarmManager: Alarms must either supply a PendingIntent or an AlarmReceiver
+12-30 15:05:56.563  5575 10414 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-30 15:05:56.563  5575 10414 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: Voilatile gRPC failure INVALID_ARGUMENT: Application credential header not valid. Please fix the client to pass a valid application credential header. [CONTEXT service_id=6 ]
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: enms: INVALID_ARGUMENT: Application credential header not valid. Please fix the client to pass a valid application credential header.
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at enmr.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at abxw.u(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at abxw.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at abxw.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at cyeg.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):27)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at czpd.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:05:56.585  5575 10414 W GlsClientGrpc: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:05:57.417 11040 11040 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:05:57.417 11040 11040 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:05:59.829   519   541 W ActivityManager: setHasOverlayUi called on unknown pid: 1049
+12-30 15:05:59.831   519   533 W ActivityManager: Scheduling restart of crashed service com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService in 1000ms for connection
+12-30 15:06:00.052   830   830 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-30 15:06:00.854 11068 11068 W .android.chrome: Unexpected CPU variant for x86: x86_64.
+12-30 15:06:00.854 11068 11068 W .android.chrome: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 15:06:00.856 11068 11068 E .android.chrome: Not starting debugger since process cannot load the jdwp agent.
+12-30 15:06:00.894 11068 11068 W ziparchive: Unable to open '/data/app/~~mDmq1yugp1qhc7X7k4J0Qg==/com.google.android.trichromelibrary_567263637-Y6zvoCX4AWN5rMgnotLwYg==/TrichromeLibrary.dm': No such file or directory
+12-30 15:06:00.894 11068 11068 W ziparchive: Unable to open '/data/app/~~mDmq1yugp1qhc7X7k4J0Qg==/com.google.android.trichromelibrary_567263637-Y6zvoCX4AWN5rMgnotLwYg==/TrichromeLibrary.dm': No such file or directory
+12-30 15:06:00.894 11068 11068 W .android.chrome: Entry not found
+12-30 15:06:00.927 11068 11083 W DynamiteModule: Local module descriptor class for com.google.android.gms.googlecertificates not found.
+12-30 15:06:00.940 11068 11083 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-30 15:06:00.940 11068 11083 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-30 15:06:00.954 11068 11083 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.dm': No such file or directory
+12-30 15:06:00.954 11068 11083 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.dm': No such file or directory
+12-30 15:06:03.682 11119 11119 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:06:03.682 11119 11119 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:06:03.963   519  2061 W FillRequestEventLogger: Couldn't find packageName: com.google.android.inputmethod.latin
+12-30 15:06:04.523  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:06:04.533  4281  4281 V Capacitor: callback: 56514554, pluginId: Filesystem, methodName: writeFile, methodData: {"path":"gse-shadow.json","data":"{\"at\":\"2026-12-30T15:06:04.520Z\",\"vault\":\"{\\\"fmt\\\":\\\"gse-vault\\\",\\\"v\\\":1,\\\"id\\\":\\\"XsOJEg4oNeFh1Uic\\\",\\\"app\\\":\\\"\\\",\\\"createdAt\\\":\\\"2026-12-30T14:56:26.848Z\\\",\\\"clean\\\":true,\\\"pw\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"S1TktS2QS\/PKxBFbiyL9aw==\\\",\\\"iv\\\":\\\"\/6oU0RNwNJ6CJzhh\\\",\\\"ct\\\":\\\"I4iLRM8UMBHYJ1gsiOarK0egkT1o7DRjV3bhWt0bFtKoJ1N34Ho01aPrnrQ8huXD\\\"},\\\"rk\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"q757YGUFWC3qpZLZI4zcKQ==\\\",\\\"iv\\\":\\\"J78aGxQVE8Sh0aCh\\\",\\\"ct\\\":\\\"ipqaY2RtNsBrnECXgjePZeEi2n\/IfL5+v7D9ckSnu9FPhsmYUu\/8Krnw2u0ZRNeV\\\"},\\\"savedAt\\\":\\\"2026-12-30T15:06:04.256Z\\\",\\\"data\\\":{\\\"iv\\\":\\\"KXGarUBWAOYkZnE9\\\",\\\"ct\\\":\\\"pd5ayPhIkfpub3YQXvqUuVuSgL4\/61IkxpHCmE77YiyYbL0Dwigq4fFZ7JFjDJt3F\/1a\/pnUQe5PvqFTtH96UYI3dEd7Ke\/FDtPZJzdHAfVcOEacGTSSNTYyvZCgZay9UPFb7Zd70E4wrbHii9kda4OXEMvQYgxXZiFHCA1Q57CXIqyhhvjA\/mbS4veYfhP+\/OD68U70mHNglsl4N9i+urRbDUe4LXFbZFJafl0x+vCQa6G8dAIZ0KYrbyPPRl5fGdSCzVqXParOLrdPd86aLtLaLLij4o4WUHvcyqoLSfcveVxkMpJuyCUQZkySml8\/lElQgK\/4\/UvH98yxZ7mvdSsyCOfudN9fh3Fj4uIA5ain+crNDrawWcnahdLDt012OAjqHVseeaRC6QTbVfZcl7jBvywymLAIwMUd4tFIPtq+Eo\/G1WH1wNcQe4dOnsUEne3f7zr1eum+w4QSmX0koXRwhdT0RZTcQ1wCVw7KmBRLO3usM8yUHAOJG19KRWu4iqGOKoPa0QUky4W3hVsKpP7K9LPsWI8T0UAtnhhxQt8iAlpuNS5ZIYSShe4XFF7yLA\/Cln7W3Q9ZZlXZFimtz4zxFcnhFgTEGG0ciJfAvUyBzZL\/xHXJxRV3cyew\/ua8+DfQXnX+\/pdLTCtV\/840RIZXHwAdgnTbmunYRTmjVimvBkha1iOHKDczR5uTCvJGIX4xstyP3XTkJsh7oa\/8wC9nbgQ4DlTN+RDQJv1f8DPhFgCcWjS8LEoIzPuGO8rvQ6OPhJHSQvg8gQGuMq\/wreWF4WybUDmD\/6umOwz3bbeFGsNduR0qJrbtt6q1BWw0TXoWFlxlvNaWPLhcAyTxAS0LrUF3hRbqv\/ev3e7okwN52ou3wzfeKu0HxzHK6kjkSDkuTFXJBuMPwyYgbA2kQ\/AvGxln1c+fX757BjwupRe9yupThQGUCJ5uxm6zwCSJjYKo+Ux0xTwQemSsJXwCKZIZVWN\/CgThoiSi6UPcTUhapw\/yU7GBc2oZD32vTJ62P2Xxs+dA4V6mtFBA+75T40fdp56i7WCrdwkdWfgjMUQn1SUOl6r8ECJjfBV\/K5pbrNJ\/IJ\/YvPOEpbsIsCnu5F1TB39VTarZ0Cd9ssWp7oGug5\/g+l0h4M7hhuVjdEnyAenNePxS9TTjuuRPr7lSvvzHO5mnSlh5ijqFJT8H6RUh1\/wfmUeX3oHEQ0\/6Iox+VGC2Jd32SFfCKQloX27xsNsOIllrxc7NLkqiXFIaoN2npyiPtWTC1kDPknc8Xk7MmQmtweu+znqH3jqylxWxBZC3vqHvwxVg64ykKDgycF51Hntp3ormZ60zy5F6FLWvJBS3Oi9v+7RSujvXnP6lmor7qNsCr88qSjM35GdIEQkxF91BbzQ6ZlVfKJhm3agc1EExVesfg+p5\/gjyuPlWuygkTwsfVYdQ6WQS0fCnDtAYtzjtHL+H1xOIv5xLxF8vXPs0gn4oh1zAqLjUE7TvRrqdLcgi3lFR0B0M7jbRNCkV4DXYokIMe6XSEaLYFD0KQiZbFGZBhbn0Lz57IvAuiwQO8m3ZWv2W85RlBWMJIjwbM0dsurSaOBUmHClWkuV8uJyw6MIUpLO50ANXh\/lZWAKsnf4s0+2CWpbWWwKfj7Fq66mrKEXM0Ks59rPZTDUZJ\/K3mLn3TxtEbk3P4fzjfwl66vRx0ntCbf7GkzHLnXtLxcbJ8PVoYPmWGqGaxzK+bB0asEsitss7IqKAQoMYEQ0c9QMqkv64L1JyjkD90tR+RYuv0FVzrIoyI1ZYpVtcORir\/QRLnrrVLNMOslIVfC17tqB3WLthlTuUFZ719K+UVvIjSAvQ0I\/nHI7Yxat0xxmbDOCPMe2C1XaX0YtgeFE28TunqcowgKMeZNuA95bN2jdkzpWRELSyGZD55V+mgtIeubQGFeMTSJ78cDpoYkmJvxX9KuP2S5g3G3UD8tE2kV7F0of5ldLAbQHzuV3y1682KPLmRadoWAgwRKVA8IcmV6vEFdJrtr\/ofrkLpAAS\/3AU2o2OpiZS5lfH4oNDVtQwdiaAKwtRtTH+TxskHroP3j18Nz5IXTY75Bn5Gl6jQ7qoWBojpJH\/kk+8780hcRH9wS75bK0lNNJWWwIx7Qt9Xfy+BehKLUb\/Ah8E3hpcC5r7gq3EuHcWTuUPqJYj3+2kXTFTySKOJ+tkgEIQ9yXxN\/0SbBSuGnDXNz9Lddrolsl9WpN3KnXyYqab6kK1pvLcFf600XJ++5XmFnSwje4K63c6GwjdgB3DH2Y\/qVVnyRR2l11uFDwa8YW1r7YqX4p9br62ejoJO7xzfaZ\/w50w0YTgqGh5MkBCwzcH5WxnYiQMHH1QsZa2HGIzSz6OitP0qATVWLL2KPTCDxatljHdVA1x8ogAH8OM5kss4QaD5pgPIbeySP9BI7h\/HQSnd88zYX0Qf+wYfmKgXXsNaczhD\/UxwWz\/\/Imyc+CXWesQ1aD0IhqyuPZ1J3zRcMQYO8KyTPceWgKv2Id+OOsH9jGeg0yfKEKt0Wti264CWmBFScevFEOjCHGCRkIzFU\/AGCzqE8lnGuUU9iQOXz8u52WkKV7Sn9cw9ceW541PdOK\/6SvhYLt+Y4\/cL9t\/NfKJqtG9WG9ATytxMa14gHpB2AEhy1VVBwUPz2iBNfJ175SV4QH+G2T\/2vkBrCFHI3SUTuJUBaqD0uFVjIKtULKtKEWxn9VP8TrWGlXpm11KSE\/eVV1s7drXCjRoA1ZsVj6a8TwMkSZBHltMs0rEfO8G5P9uQDhGIcAzGcilbKSJJsVwt7rxw5yzXaqmc31nIEu1kIC0y6gzTRLSS2knYuTxlbKnQuy8Etxksp6iGB74qbpnDwLZn1ZXrq8jDt9aei6KQWOxfwvwmnGMDk9MG2DsR2UaW44jiERQxqOrDXSVNomxVte+CEXGkVvpnYkRAc3DXme5+eeSREluG6dfio9+od8zWIYlfLIis3xUQqycHTXmuf1bLTtOIq1VO+XGm2rzNbTy1XCiusS5f\/JBHp28ro6VzEG3vkutTNxUqzOmcW7CTPn6V0UGHfNL2X8ljp2U+S\/tGBSPqspp573ulBc22YaK0pxzl1bJQ34KyLQyL6VcXnDEd7ISW0Vc0LK8mDf4O1QzZVlnfb7y6ORfYB4Pl4
+12-30 15:06:04.546  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"uri":"file:///data/user/0/com.blaq24.gsetracker/files/gse-shadow.json"}
+12-30 15:06:06.469 11142 11142 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:06:06.469 11142 11142 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:06:07.928 11157 11157 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 15:06:07.929 11157 11157 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 15:06:08.143  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:06:08.151  4281  4281 V Capacitor: callback: 56514555, pluginId: Filesystem, methodName: writeFile, methodData: {"path":"gse-shadow.json","data":"{\"at\":\"2026-12-30T15:06:08.140Z\",\"vault\":\"{\\\"fmt\\\":\\\"gse-vault\\\",\\\"v\\\":1,\\\"id\\\":\\\"XsOJEg4oNeFh1Uic\\\",\\\"app\\\":\\\"\\\",\\\"createdAt\\\":\\\"2026-12-30T14:56:26.848Z\\\",\\\"clean\\\":true,\\\"pw\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"S1TktS2QS\/PKxBFbiyL9aw==\\\",\\\"iv\\\":\\\"\/6oU0RNwNJ6CJzhh\\\",\\\"ct\\\":\\\"I4iLRM8UMBHYJ1gsiOarK0egkT1o7DRjV3bhWt0bFtKoJ1N34Ho01aPrnrQ8huXD\\\"},\\\"rk\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"q757YGUFWC3qpZLZI4zcKQ==\\\",\\\"iv\\\":\\\"J78aGxQVE8Sh0aCh\\\",\\\"ct\\\":\\\"ipqaY2RtNsBrnECXgjePZeEi2n\/IfL5+v7D9ckSnu9FPhsmYUu\/8Krnw2u0ZRNeV\\\"},\\\"savedAt\\\":\\\"2026-12-30T15:06:04.256Z\\\",\\\"data\\\":{\\\"iv\\\":\\\"KXGarUBWAOYkZnE9\\\",\\\"ct\\\":\\\"pd5ayPhIkfpub3YQXvqUuVuSgL4\/61IkxpHCmE77YiyYbL0Dwigq4fFZ7JFjDJt3F\/1a\/pnUQe5PvqFTtH96UYI3dEd7Ke\/FDtPZJzdHAfVcOEacGTSSNTYyvZCgZay9UPFb7Zd70E4wrbHii9kda4OXEMvQYgxXZiFHCA1Q57CXIqyhhvjA\/mbS4veYfhP+\/OD68U70mHNglsl4N9i+urRbDUe4LXFbZFJafl0x+vCQa6G8dAIZ0KYrbyPPRl5fGdSCzVqXParOLrdPd86aLtLaLLij4o4WUHvcyqoLSfcveVxkMpJuyCUQZkySml8\/lElQgK\/4\/UvH98yxZ7mvdSsyCOfudN9fh3Fj4uIA5ain+crNDrawWcnahdLDt012OAjqHVseeaRC6QTbVfZcl7jBvywymLAIwMUd4tFIPtq+Eo\/G1WH1wNcQe4dOnsUEne3f7zr1eum+w4QSmX0koXRwhdT0RZTcQ1wCVw7KmBRLO3usM8yUHAOJG19KRWu4iqGOKoPa0QUky4W3hVsKpP7K9LPsWI8T0UAtnhhxQt8iAlpuNS5ZIYSShe4XFF7yLA\/Cln7W3Q9ZZlXZFimtz4zxFcnhFgTEGG0ciJfAvUyBzZL\/xHXJxRV3cyew\/ua8+DfQXnX+\/pdLTCtV\/840RIZXHwAdgnTbmunYRTmjVimvBkha1iOHKDczR5uTCvJGIX4xstyP3XTkJsh7oa\/8wC9nbgQ4DlTN+RDQJv1f8DPhFgCcWjS8LEoIzPuGO8rvQ6OPhJHSQvg8gQGuMq\/wreWF4WybUDmD\/6umOwz3bbeFGsNduR0qJrbtt6q1BWw0TXoWFlxlvNaWPLhcAyTxAS0LrUF3hRbqv\/ev3e7okwN52ou3wzfeKu0HxzHK6kjkSDkuTFXJBuMPwyYgbA2kQ\/AvGxln1c+fX757BjwupRe9yupThQGUCJ5uxm6zwCSJjYKo+Ux0xTwQemSsJXwCKZIZVWN\/CgThoiSi6UPcTUhapw\/yU7GBc2oZD32vTJ62P2Xxs+dA4V6mtFBA+75T40fdp56i7WCrdwkdWfgjMUQn1SUOl6r8ECJjfBV\/K5pbrNJ\/IJ\/YvPOEpbsIsCnu5F1TB39VTarZ0Cd9ssWp7oGug5\/g+l0h4M7hhuVjdEnyAenNePxS9TTjuuRPr7lSvvzHO5mnSlh5ijqFJT8H6RUh1\/wfmUeX3oHEQ0\/6Iox+VGC2Jd32SFfCKQloX27xsNsOIllrxc7NLkqiXFIaoN2npyiPtWTC1kDPknc8Xk7MmQmtweu+znqH3jqylxWxBZC3vqHvwxVg64ykKDgycF51Hntp3ormZ60zy5F6FLWvJBS3Oi9v+7RSujvXnP6lmor7qNsCr88qSjM35GdIEQkxF91BbzQ6ZlVfKJhm3agc1EExVesfg+p5\/gjyuPlWuygkTwsfVYdQ6WQS0fCnDtAYtzjtHL+H1xOIv5xLxF8vXPs0gn4oh1zAqLjUE7TvRrqdLcgi3lFR0B0M7jbRNCkV4DXYokIMe6XSEaLYFD0KQiZbFGZBhbn0Lz57IvAuiwQO8m3ZWv2W85RlBWMJIjwbM0dsurSaOBUmHClWkuV8uJyw6MIUpLO50ANXh\/lZWAKsnf4s0+2CWpbWWwKfj7Fq66mrKEXM0Ks59rPZTDUZJ\/K3mLn3TxtEbk3P4fzjfwl66vRx0ntCbf7GkzHLnXtLxcbJ8PVoYPmWGqGaxzK+bB0asEsitss7IqKAQoMYEQ0c9QMqkv64L1JyjkD90tR+RYuv0FVzrIoyI1ZYpVtcORir\/QRLnrrVLNMOslIVfC17tqB3WLthlTuUFZ719K+UVvIjSAvQ0I\/nHI7Yxat0xxmbDOCPMe2C1XaX0YtgeFE28TunqcowgKMeZNuA95bN2jdkzpWRELSyGZD55V+mgtIeubQGFeMTSJ78cDpoYkmJvxX9KuP2S5g3G3UD8tE2kV7F0of5ldLAbQHzuV3y1682KPLmRadoWAgwRKVA8IcmV6vEFdJrtr\/ofrkLpAAS\/3AU2o2OpiZS5lfH4oNDVtQwdiaAKwtRtTH+TxskHroP3j18Nz5IXTY75Bn5Gl6jQ7qoWBojpJH\/kk+8780hcRH9wS75bK0lNNJWWwIx7Qt9Xfy+BehKLUb\/Ah8E3hpcC5r7gq3EuHcWTuUPqJYj3+2kXTFTySKOJ+tkgEIQ9yXxN\/0SbBSuGnDXNz9Lddrolsl9WpN3KnXyYqab6kK1pvLcFf600XJ++5XmFnSwje4K63c6GwjdgB3DH2Y\/qVVnyRR2l11uFDwa8YW1r7YqX4p9br62ejoJO7xzfaZ\/w50w0YTgqGh5MkBCwzcH5WxnYiQMHH1QsZa2HGIzSz6OitP0qATVWLL2KPTCDxatljHdVA1x8ogAH8OM5kss4QaD5pgPIbeySP9BI7h\/HQSnd88zYX0Qf+wYfmKgXXsNaczhD\/UxwWz\/\/Imyc+CXWesQ1aD0IhqyuPZ1J3zRcMQYO8KyTPceWgKv2Id+OOsH9jGeg0yfKEKt0Wti264CWmBFScevFEOjCHGCRkIzFU\/AGCzqE8lnGuUU9iQOXz8u52WkKV7Sn9cw9ceW541PdOK\/6SvhYLt+Y4\/cL9t\/NfKJqtG9WG9ATytxMa14gHpB2AEhy1VVBwUPz2iBNfJ175SV4QH+G2T\/2vkBrCFHI3SUTuJUBaqD0uFVjIKtULKtKEWxn9VP8TrWGlXpm11KSE\/eVV1s7drXCjRoA1ZsVj6a8TwMkSZBHltMs0rEfO8G5P9uQDhGIcAzGcilbKSJJsVwt7rxw5yzXaqmc31nIEu1kIC0y6gzTRLSS2knYuTxlbKnQuy8Etxksp6iGB74qbpnDwLZn1ZXrq8jDt9aei6KQWOxfwvwmnGMDk9MG2DsR2UaW44jiERQxqOrDXSVNomxVte+CEXGkVvpnYkRAc3DXme5+eeSREluG6dfio9+od8zWIYlfLIis3xUQqycHTXmuf1bLTtOIq1VO+XGm2rzNbTy1XCiusS5f\/JBHp28ro6VzEG3vkutTNxUqzOmcW7CTPn6V0UGHfNL2X8ljp2U+S\/tGBSPqspp573ulBc22YaK0pxzl1bJQ34KyLQyL6VcXnDEd7ISW0Vc0LK8mDf4O1QzZVlnfb7y6ORfYB4Pl4
+12-30 15:06:08.158  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"uri":"file:///data/user/0/com.blaq24.gsetracker/files/gse-shadow.json"}
+12-30 15:06:09.661  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:06:09.662  4281  4281 V Capacitor: callback: 56514556, pluginId: Filesystem, methodName: readFile, methodData: {"path":"gse-shadow.json","directory":"DATA","encoding":"utf8"}
+12-30 15:06:09.676  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"data":"{\"at\":\"2026-12-30T15:06:08.140Z\",\"vault\":\"{\\\"fmt\\\":\\\"gse-vault\\\",\\\"v\\\":1,\\\"id\\\":\\\"XsOJEg4oNeFh1Uic\\\",\\\"app\\\":\\\"\\\",\\\"createdAt\\\":\\\"2026-12-30T14:56:26.848Z\\\",\\\"clean\\\":true,\\\"pw\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"S1TktS2QS/PKxBFbiyL9aw==\\\",\\\"iv\\\":\\\"/6oU0RNwNJ6CJzhh\\\",\\\"ct\\\":\\\"I4iLRM8UMBHYJ1gsiOarK0egkT1o7DRjV3bhWt0bFtKoJ1N34Ho01aPrnrQ8huXD\\\"},\\\"rk\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"q757YGUFWC3qpZLZI4zcKQ==\\\",\\\"iv\\\":\\\"J78aGxQVE8Sh0aCh\\\",\\\"ct\\\":\\\"ipqaY2RtNsBrnECXgjePZeEi2n/IfL5+v7D9ckSnu9FPhsmYUu/8Krnw2u0ZRNeV\\\"},\\\"savedAt\\\":\\\"2026-12-30T15:06:04.256Z\\\",\\\"data\\\":{\\\"iv\\\":\\\"KXGarUBWAOYkZnE9\\\",\\\"ct\\\":\\\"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
+12-30 15:06:09.682  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:06:09.684  4281  4281 V Capacitor: callback: 56514557, pluginId: Filesystem, methodName: writeFile, methodData: {"path":"gse-note-x.pdf","data":"eA==","directory":"CACHE"}
+12-30 15:06:09.690  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"uri":"file:///data/user/0/com.blaq24.gsetracker/cache/gse-note-x.pdf"}
+12-30 15:06:09.691  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:06:09.692  4281  4281 V Capacitor: callback: 56514558, pluginId: Filesystem, methodName: readdir, methodData: {"path":"","directory":"CACHE"}
+12-30 15:06:09.697  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"files":[{"name":"WebView","type":"directory","size":4096,"mtime":1798642585831,"ctime":1798642582000,"uri":"file:///data/user/0/com.blaq24.gsetracker/cache/WebView"},{"name":"gse-note-x.pdf","type":"file","size":1,"mtime":1798643169683,"ctime":1798643169000,"uri":"file:///data/user/0/com.blaq24.gsetracker/cache/gse-note-x.pdf"}]}
+12-30 15:06:09.698  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:06:09.699  4281  4281 V Capacitor: callback: 56514559, pluginId: Filesystem, methodName: deleteFile, methodData: {"path":"gse-note-x.pdf","directory":"CACHE"}
+12-30 15:06:09.703  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-30 15:06:09.705  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:06:09.706  4281  4281 V Capacitor: callback: 56514560, pluginId: Filesystem, methodName: readdir, methodData: {"path":"","directory":"CACHE"}
+12-30 15:06:09.710  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"files":[{"name":"WebView","type":"directory","size":4096,"mtime":1798642585831,"ctime":1798642582000,"uri":"file:///data/user/0/com.blaq24.gsetracker/cache/WebView"}]}
+12-30 15:06:10.029  4281  4281 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:06:10.041  4281  4281 V Capacitor: callback: 56514561, pluginId: Filesystem, methodName: writeFile, methodData: {"path":"gse-shadow.json","data":"{\"at\":\"2026-12-30T15:06:10.028Z\",\"vault\":\"{\\\"fmt\\\":\\\"gse-vault\\\",\\\"v\\\":1,\\\"id\\\":\\\"XsOJEg4oNeFh1Uic\\\",\\\"app\\\":\\\"\\\",\\\"createdAt\\\":\\\"2026-12-30T14:56:26.848Z\\\",\\\"clean\\\":true,\\\"pw\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"S1TktS2QS\/PKxBFbiyL9aw==\\\",\\\"iv\\\":\\\"\/6oU0RNwNJ6CJzhh\\\",\\\"ct\\\":\\\"I4iLRM8UMBHYJ1gsiOarK0egkT1o7DRjV3bhWt0bFtKoJ1N34Ho01aPrnrQ8huXD\\\"},\\\"rk\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"q757YGUFWC3qpZLZI4zcKQ==\\\",\\\"iv\\\":\\\"J78aGxQVE8Sh0aCh\\\",\\\"ct\\\":\\\"ipqaY2RtNsBrnECXgjePZeEi2n\/IfL5+v7D9ckSnu9FPhsmYUu\/8Krnw2u0ZRNeV\\\"},\\\"savedAt\\\":\\\"2026-12-30T15:06:09.791Z\\\",\\\"data\\\":{\\\"iv\\\":\\\"993QSSY0RcqzoZfC\\\",\\\"ct\\\":\\\"S1vMqxngIzOa4bNA5+UC\/XtjaATPBTQGARmagfYRG6x4LLfihGv1imby8UCtdVq+RxI5hM9DN3WNOwbSm+JoPJ6vzvJg0G2svveq27r52lxePkbs4SiO\/Hx7es2opLIVYag+oP0FLm0Lr2tkDgjZhuQzWO5D3itmpGfyzQIBgxozaBHmzRnxgHoNlBM8N87DWzibf+XPUsRLaYy9vmVLF8CUo2D2Atk8nk4aC017KZtuaiahz+OfrlVj18aDTijb8PC9+SEwEx4QI6kwGBypG\/lswuDmv6i09\/1q7wrtB1MheQ1YCZoz1MapFrtHEPZtZ9Vi4VnHjMrodJnFWaTNHAD38nZsMN6CCwXJsNoKsAKuxqlp+fhpXusML7BWeyj14O1anhtZh1QcRkCl0HHymXebC4vZ9rVPC4SXNThZneimtZABlYVkTKO0rfikzW+W4VZ80hHwSonPP+Mw2ZpXgktBbT2itR0GNyURuBTKAHb3r\/hctxFLvaWOuktb++AEt1dHw6b\/7LAaUTdyruFsyIPry3VcgSG\/ygHQgPMy\/tKt1dbJMTCzNrGoBUFo6YmiStbIml0SwaZLHz6plvj7mc3clkx+\/tp7jOTYKEqWTAYX3fQSfhqqNaXA17KdOaBjJx3x25y+Okdoi5Q9S0wtD93OkzcfNDI493ekaeo50bbZ5tYjqHvtuBPhvaG\/\/6bbwl88cprl+qkpckgINvZ92Ck+e5dj4kKcKzvYWumKEP2akqDgkCvwRH+b506MsLecjqZeS5LtbPusw3NwWtzLohrCZIaZ8C4y7YWe04OaGqtcV3ELpDXi0Rq654sTwOBtjC6qzi+L3dPnJARBJO9LNYebLzCMcfRnP1C+blF2gTpDw8N8gSOvC9KObZ7XncLLv9fwkR0rOGo0BdxrUxp7LTfxrsAB58Xr0CYNx67QzwqOphVEDCFEqV3E8vYE+hVDpoedtJBoIfrV4yPCrrn2gjI1HjsnbavM\/BZu+wWnGyqbjVmKb1vatPZcNTo1pL\/73UpqBISCf1CxStCk1SKQUGhGm7y0bsngRU5xKSIPvql4v3BsRIhH5lEKAFoGx6\/8Bkmlhq2z2RFLXnFe2hmQnpXpOgYaC91qf51EnE59HcG9vbHoGnhei8SUyZT3dM0aOzy+boH3AlkFmXMh11gz40uLAUyTprXQmG6Pn7LhI\/vkyJXma39LZNkUVCsOzk6+woR2967\/UOXjhIGlavSz8nMkIsjfhDPrKDkRsM5D7ksvtR\/166YpJSbAW1wQ5+SXtjxtXTqz0vgtRMTgQ8k\/vxuMeuGsrK8xbO8xPfnPWiSrRsI4+lUbYMP4Gb28LfITZKQ2GU67EudbDzZ79Q\/eCencUTFX061eJKayH4B7zT7JK7NTQwwO6FmEjXAEJ3AqKU4+oDvSmRwXiRlk1FD921AGM1yT8OdFZkF2oJCQsLtT86NbN0tmEHutMcjNIHGhjvMDmJFgy7f8WdW5xkZcQB4L\/quchwrav1MrvfejKXiQ6bG1YaRXBET4jE5CfSZKRpYxjURXZ3Cq2j1ZhldZPnGCDH++epXzwl5H05HNWlP98ZHUoCgge2IWCtPRXTQGB8Pby1g3tca6vyCGH4ScQy0nkOgxR6jn7PP6ydAgEG4JYgUp4XHPtWQWawRHrThqnAUo3BsbGh4QwU9\/xPhyc6OhPnbep8R3T\/phdbfnE\/YXj75KVjsMdbGBSvBZDWh92J4Ns5Em09E9PBAiz+MW5pv2AY+ZVhQ8BIt2nTLkkfUzYKuGsPJjak7KLlCd+vm6df5jxsapSyusmgl6sAbFf4kQ5kgLSy0g1ZLlcY0pc7yDxBKbk\/85vdT69dnlYCK0MB011XW8j1Cx9DpZmTfm3vw5olXdKNSanCYSO2wbLN47qtz+jV8sJMcW5\/ordtltMFrVzpUwFFWkyaVTwKGU75SNv9x7VFUyvmsIiTssgblz8AIDtL9eyEevEqBnMQL384rP0Zsi2ehfdxE+FIx7DK6bewWRAe\/ZAK5b48MQ+PM9N7vtcG5\/H5IHPS8VLrgaY+1JfStRiyBFoWO3fflirjsPDyd6OS4b+1jePZAlx0fWs4zuke16HeSR7GMJ852ZsVFsSzHGWaxsDQWW1q8VxhnNLNzQwPeKLHeiWdy7kN7pf8yML7GeWWs3E4dKU3eFOzLaRutfhwzuBEfI7hdS5RGtcOBTWmO3XQJSIloQbgQIHOURQy4qzyoMS0YJShVRs3ILqQBU59H4\/M2k5yncvAU9krwoOcn2jzpdtHnIhSEZRUvzXFRnedY3Qrfl6i2o9e0nv0w1LxgWCyvQ4Y\/pQCL69HTWJZQ0r1Kelrc48Jq69Vfka1sSf+Q+19KLkoITcRCwY939qzOgCdl0TOI9fYgVB65a5F42nXNvlXU1Or++PtkKeZrp4D22NRcZ2yp+g6hkTQBFPfV\/pZI+Rn7wt3ykq\/C2FzQjXOdsrygBacbkJnrywpyIOsMYU6IgDEmBrUq2hLLHBJFTIAlE2wrOXSCK0pkWboSr6eo5ga1fNNFh1iOD9tlgP7i1m4otHY0nWuRC4UCsu7s1jXclWtqMU7aZizCx5IxsP3xt7ShnbR+NccZwcwzEKF4pQzrs+ez1rVXNZmSrjSs1vjtVQs7\/cnUd9gpd+aJfaK1qsEgOMnZI3ERLxZZYdMQxtdXUo3GQPtFRcR1DTcDGBILqFGqeMFxp\/vYv6iCInSDRqhMxf3OWNArMEennnkpl\/G3gle3zwib3aovuLClnIS7lABqWHsnlJd81eb8RN9evC164eesufOttOmUDMPxBhKvQIiaLqcCGrGW0oyleLOwngpCOmF+x39Z\/DsglmcfmDbIugYwtIN3NQs63pay14n4U41QGgTJ+nmGy7uVY1hVcKzqreRVFiG3KSAueW0A2d4F3+P6ziuKElSteR7ILjTEahEoaTvjPBDXKocuExxfnQ2JD0dvn0lWbTVqQdoFXezxfn0RgYTdZkdelNBdOztiJygaRMV7i5rNLAncqlLcYtKqG9hxaGta20rJ8ppHfotIgpHrFaTVtw0E6vZA1oygNkIZvoSOhyoIrEEonobHce\/fUl9RX6ZrlJn1fbTLKv7Eqtm\/p0Ena6FGzRQg7TVEhVYxZomKR3QihQNZ99LtpFnUHiL9zbwFmdTG3nILRb
+12-30 15:06:10.046  4281  4281 I Capacitor/Console: File:  - Line 333 - Msg: {"uri":"file:///data/user/0/com.blaq24.gsetracker/files/gse-shadow.json"}
+12-30 15:06:11.251   519   532 W ActivityTaskManager: Force removing ActivityRecord{5196d96 u0 com.blaq24.gsetracker/.MainActivity t8 f}}: app died, no saved state
+12-30 15:06:11.265   519  1666 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-30 15:06:11.487     0     0 W binder_debug: 66 callbacks suppressed
+12-30 15:06:11.305   519  2061 W WindowManager: Failed to deliver inset control state change to w=Window{7bd4276 u0 com.blaq24.gsetracker/com.blaq24.gsetracker.MainActivity}
+12-30 15:06:11.305   519  2061 W WindowManager: android.os.DeadObjectException
+12-30 15:06:11.305   519  2061 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at android.view.IWindow$Stub$Proxy.insetsControlChanged(IWindow.java:479)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.WindowState.notifyInsetsControlChanged(WindowState.java:3802)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.InsetsStateController.lambda$notifyPendingInsetsControlChanged$3(InsetsStateController.java:343)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.InsetsStateController.$r8$lambda$8yykPRG1GyNq_J17QvL9d5xANMc(InsetsStateController.java:0)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.InsetsStateController$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.WindowAnimator.executeAfterPrepareSurfacesRunnables(WindowAnimator.java:294)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacementNoTrace(RootWindowContainer.java:811)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.RootWindowContainer.performSurfacePlacement(RootWindowContainer.java:756)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop(WindowSurfacePlacer.java:177)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:126)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.WindowManagerService.relayoutWindow(WindowManagerService.java:2410)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.Session.relayout(Session.java:249)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at android.view.IWindowSession$Stub.onTransact(IWindowSession.java:701)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at com.android.server.wm.Session.onTransact(Session.java:178)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-30 15:06:11.305   519  2061 W WindowManager: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-30 15:06:11.309   519  2105 W InputManager-JNI: Input channel object '7bd4276 com.blaq24.gsetracker/com.blaq24.gsetracker.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:06:11.386   519  2482 W ProcessStats: Tracking association SourceState{f57ff20 com.google.android.apps.nexuslauncher/10169 BTop #14980} whose proc state 2 is better than process ProcessState{143a032 com.google.android.googlequicksearchbox:search/10132 pkg=com.google.android.googlequicksearchbox} proc state 6 (22 skipped)
+12-30 15:06:11.416  1103  1103 W BcSmartspaceCard: No title view to update
+12-30 15:06:11.505 11204 11204 W ocess.gservices: Unexpected CPU variant for x86: x86_64.
+12-30 15:06:11.505 11204 11204 W ocess.gservices: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 15:06:11.506  1103  1103 W TextView: onProvideContentCaptureStructure(): calling assumeLayout()
+12-30 15:06:11.511 11204 11204 E ocess.gservices: Not starting debugger since process cannot load the jdwp agent.
+12-30 15:06:11.595   519   818 W ActivityManager: Slow operation: 80ms so far, now at attachApplicationLocked: immediately before bindApplication
+12-30 15:06:11.595   519   818 W ActivityManager: Slow operation: 80ms so far, now at attachApplicationLocked: immediately after bindApplication
+12-30 15:06:11.595   519   818 W ActivityManager: Slow operation: 80ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+12-30 15:06:11.681   519   897 W WindowManager: Exception thrown during dispatchAppVisibility Window{7bd4276 u0 com.blaq24.gsetracker/com.blaq24.gsetracker.MainActivity EXITING}
+12-30 15:06:11.681   519   897 W WindowManager: android.os.DeadObjectException
+12-30 15:06:11.681   519   897 W WindowManager: 	at android.os.BinderProxy.transactNative(Native Method)
+12-30 15:06:11.681   519   897 W WindowManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-30 15:06:11.681   519   897 W WindowManager: 	at android.view.IWindow$Stub$Proxy.dispatchAppVisibility(IWindow.java:546)
+12-30 15:06:11.681   519   897 W WindowManager: 	at com.android.server.wm.WindowState.sendAppVisibilityToClients(WindowState.java:3271)
+12-30 15:06:11.681   519   897 W WindowManager: 	at com.android.server.wm.WindowContainer.sendAppVisibilityToClients(WindowContainer.java:1221)
+12-30 15:06:11.681   519   897 W WindowManager: 	at com.android.server.wm.WindowToken.setClientVisible(WindowToken.java:409)
+12-30 15:06:11.681   519   897 W WindowManager: 	at com.android.server.wm.ActivityRecord.setClientVisible(ActivityRecord.java:6946)
+12-30 15:06:11.681   519   897 W WindowManager: 	at com.android.server.wm.ActivityRecord.postApplyAnimation(ActivityRecord.java:5637)
+12-30 15:06:11.681   519   897 W WindowManager: 	at com.android.server.wm.ActivityRecord.commitVisibility(ActivityRecord.java:5580)
+12-30 15:06:11.681   519   897 W WindowManager: 	at com.android.server.wm.Transition.finishTransition(Transition.java:1151)
+12-30 15:06:11.681   519   897 W WindowManager: 	at com.android.server.wm.TransitionController.finishTransition(TransitionController.java:868)
+12-30 15:06:11.681   519   897 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.finishTransition(WindowOrganizerController.java:396)
+12-30 15:06:11.681   519   897 W WindowManager: 	at android.window.IWindowOrganizerController$Stub.onTransact(IWindowOrganizerController.java:286)
+12-30 15:06:11.681   519   897 W WindowManager: 	at com.android.server.wm.WindowOrganizerController.onTransact(WindowOrganizerController.java:181)
+12-30 15:06:11.681   519   897 W WindowManager: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-30 15:06:11.681   519   897 W WindowManager: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-30 15:06:11.697   519   541 W ActivityManager: setHasOverlayUi called on unknown pid: 4281
+12-30 15:06:11.707   830   862 W Looper  : Slow dispatch took 90ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda0@6fe7ec3 m=0
+12-30 15:06:11.810   399   399 E BpTransactionCompletedListener: Failed to transact (-32)
+12-30 15:06:12.226   519 11219 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-30 15:06:12.375  1719  2404 W A       : Couldn't calculate ClientInstanceId, no account name
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: Invalid input from icing corpus JSON flag.
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at android.util.JsonReader.checkLenient(JsonReader.java:840)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at android.util.JsonReader.nextInArray(JsonReader.java:615)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at android.util.JsonReader.peek(JsonReader.java:345)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at android.util.JsonReader.hasNext(JsonReader.java:321)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.k.c(PG:7)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.apps.gsa.searchbox.c.b.b.k.<init>(PG:5)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.apps.gsa.staticplugins.searchboxroot.features.n.a.c.<init>(PG:16)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.apps.gsa.staticplugins.searchboxroot.b.a(PG:14)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.apps.gsa.staticplugins.searchboxroot.x.<init>(PG:7)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.apps.gsa.binaries.velvet.app.akd.b(PG:15)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at dagger.a.e.b(PG:1)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.apps.gsa.staticplugins.searchboxroot.a.a.a(PG:3)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.apps.gsa.binaries.velvet.app.ok.f(Unknown Source:2541)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.apps.gsa.binaries.velvet.app.ok.b(PG:1)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.apps.gsa.search.core.service.g.a.c.a(PG:2)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.libraries.gsa.k.a.f.a(PG:2)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.common.util.concurrent.dx.a(PG:1)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.common.util.concurrent.cv.run(PG:4)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.common.util.concurrent.dz.run(PG:1)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.libraries.i.k.run(PG:2)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at com.google.android.libraries.i.p.run(PG:4)
+12-30 15:06:12.406  1719  2441 W CorpusConfigHelper: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:06:12.429  1719  2444 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-30 15:06:12.508  1719  2403 W earchbox:search: Long monitor contention with owner BG Thread #3 (2405) at void java.lang.Runtime.loadLibrary0(java.lang.ClassLoader, java.lang.Class, java.lang.String)(Runtime.java:1084) waiters=0 in void java.lang.Runtime.loadLibrary0(java.lang.ClassLoader, java.lang.Class, java.lang.String) for 141ms
+12-30 15:06:12.514 11228 11228 W e.process.gapps: Unexpected CPU variant for x86: x86_64.
+12-30 15:06:12.514 11228 11228 W e.process.gapps: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 15:06:12.517  5575  5575 W SystemServiceRegistry: No service published for: persistent_data_block
+12-30 15:06:12.518 11228 11228 E e.process.gapps: Not starting debugger since process cannot load the jdwp agent.
+12-30 15:06:12.540  1719  2405 W SQLiteLog: (28) double-quoted string literal: "MAIN_FEED"
+12-30 15:06:12.540  1719  2405 W SQLiteLog: (28) double-quoted string literal: "Session::Current"
+12-30 15:06:12.540  1719  2405 W SQLiteLog: (28) double-quoted string literal: "MAIN_FEED"
+12-30 15:06:12.540  1719  2405 W SQLiteLog: (28) double-quoted string literal: "Session::Current"
+12-30 15:06:12.549  1719  2405 W A       : Didn't find the session (MAIN_FEED, true)
+12-30 15:06:12.549  1719  2405 W A       : Didn't find the session (MAIN_FEED, false)
+12-30 15:06:12.550  1719  2441 W A       : RenderableStreamDataSource#loadData - failed precheck
+12-30 15:06:12.550  1719  2441 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@37a07fa)
+12-30 15:06:12.550  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
+12-30 15:06:12.550  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ap.invokeSuspend(PG:5)
+12-30 15:06:12.550  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ap.invoke(PG:1)
+12-30 15:06:12.550  1719  2441 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-30 15:06:12.550  1719  2441 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-30 15:06:12.550  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.v.bb.f(PG:2)
+12-30 15:06:12.550  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.v.bb.d(PG:15)
+12-30 15:06:12.550  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.v.an.invokeSuspend(PG:1)
+12-30 15:06:12.550  1719  2441 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
+12-30 15:06:12.550  1719  2441 W A       : 	at kotlinx.coroutines.ea.mn(PG:6)
+12-30 15:06:12.550  1719  2441 W A       : 	at kotlinx.coroutines.a.resumeWith(PG:3)
+12-30 15:06:12.550  1719  2441 W A       : 	at i.c.b.a.a.resumeWith(PG:9)
+12-30 15:06:12.550  1719  2441 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
+12-30 15:06:12.550  1719  2441 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
+12-30 15:06:12.550  1719  2441 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-30 15:06:12.550  1719  2441 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:06:12.550  1719  2441 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:06:12.550  1719  2441 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-30 15:06:12.550  1719  2441 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-30 15:06:12.550  1719  2441 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:06:12.565  1719  2441 W A       : Fetch failed. Renderable stream failure reason: USER_SIGNED_OUT
+12-30 15:06:12.565  1719  2441 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@37a07fa)
+12-30 15:06:12.565  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
+12-30 15:06:12.565  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invokeSuspend(PG:5)
+12-30 15:06:12.565  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invoke(PG:1)
+12-30 15:06:12.565  1719  2441 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-30 15:06:12.565  1719  2441 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-30 15:06:12.565  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.c(PG:2)
+12-30 15:06:12.565  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:5)
+12-30 15:06:12.565  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invoke(PG:1)
+12-30 15:06:12.565  1719  2441 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-30 15:06:12.565  1719  2441 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-30 15:06:12.565  1719  2441 W A       : 	at com.google.android.apps.search.googleapp.discover.v.al.invokeSuspend(PG:4)
+12-30 15:06:12.565  1719  2441 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
+12-30 15:06:12.565  1719  2441 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
+12-30 15:06:12.565  1719  2441 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
+12-30 15:06:12.565  1719  2441 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-30 15:06:12.565  1719  2441 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:06:12.565  1719  2441 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:06:12.565  1719  2441 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-30 15:06:12.565  1719  2441 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-30 15:06:12.565  1719  2441 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:06:12.605  1719  1719 W A       : Failed RenderableStream callback; SubscriptionCallbacks#onError(Throwable) called.
+12-30 15:06:12.605  1719  1719 W A       : com.google.android.apps.search.googleapp.discover.v.i: DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@37a07fa)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.apps.search.googleapp.discover.v.ak.a(PG:1)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:17)
+12-30 15:06:12.605  1719  1719 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
+12-30 15:06:12.605  1719  1719 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-30 15:06:12.605  1719  1719 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:06:12.605  1719  1719 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-30 15:06:12.605  1719  1719 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:06:12.605  1719  1719 W A       : Caused by: DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@37a07fa)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invokeSuspend(PG:5)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invoke(PG:1)
+12-30 15:06:12.605  1719  1719 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-30 15:06:12.605  1719  1719 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.c(PG:2)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:5)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invoke(PG:1)
+12-30 15:06:12.605  1719  1719 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-30 15:06:12.605  1719  1719 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-30 15:06:12.605  1719  1719 W A       : 	at com.google.android.apps.search.googleapp.discover.v.al.invokeSuspend(PG:4)
+12-30 15:06:12.605  1719  1719 W A       : 	... 9 more
+12-30 15:06:12.625  1719  1719 W FontsContract: Platform version of downloadable fonts is deprecated. Please use androidx version instead.
+12-30 15:06:12.650  1719  1719 W View    : requestLayout() improperly called by android.widget.FrameLayout{f79c932 V.E...... ......ID 0,0-1080,525 #7f0b0fee app:id/googleapp_discover_header_container} during layout: running second layout pass
+12-30 15:06:13.461   519   897 W ActivityTaskManager: callingPackage for (uid=2000, pid=11256) has no WPC
+12-30 15:06:13.761   830   862 W Looper  : Slow delivery took 36ms wmshell.main h=android.os.Handler c=com.android.wm.shell.pip.phone.PipController$$ExternalSyntheticLambda1@d4f857a m=0
+12-30 15:06:13.763   519   549 W ActivityManager: Slow operation: 253ms so far, now at startProcess: returned from zygote!
+12-30 15:06:13.769   519   549 W ActivityManager: Slow operation: 259ms so far, now at startProcess: done updating battery stats
+12-30 15:06:13.770   519   549 W ActivityManager: Slow operation: 260ms so far, now at startProcess: building log message
+12-30 15:06:13.771   519   549 W ActivityManager: Slow operation: 261ms so far, now at startProcess: starting to update pids map
+12-30 15:06:13.785   830   862 W Looper  : Drained
+12-30 15:06:13.800   519   549 W ActivityManager: Slow operation: 290ms so far, now at startProcess: done updating pids map
+12-30 15:06:13.852   830   872 W Looper  : Slow delivery took 66ms wmshell.anim h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda1@536bb1b m=0
+12-30 15:06:13.918   830   862 W Looper  : Slow dispatch took 38ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda0@44d45f6 m=0
+12-30 15:06:14.045 11259 11259 W aq24.gsetracker: Unexpected CPU variant for x86: x86_64.
+12-30 15:06:14.045 11259 11259 W aq24.gsetracker: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 15:06:14.148 11259 11259 W ziparchive: Unable to open '/data/app/~~BcgHGtlckUvriChsUszWTA==/com.blaq24.gsetracker-dXawlRgdcSE3gTFYseGh2g==/base.dm': No such file or directory
+12-30 15:06:14.149 11259 11259 W ziparchive: Unable to open '/data/app/~~BcgHGtlckUvriChsUszWTA==/com.blaq24.gsetracker-dXawlRgdcSE3gTFYseGh2g==/base.dm': No such file or directory
+12-30 15:06:14.358 11259 11259 W aq24.gsetracker: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+12-30 15:06:14.368 11259 11259 W ziparchive: Unable to open '/data/app/~~mDmq1yugp1qhc7X7k4J0Qg==/com.google.android.trichromelibrary_567263637-Y6zvoCX4AWN5rMgnotLwYg==/TrichromeLibrary.dm': No such file or directory
+12-30 15:06:14.368 11259 11259 W ziparchive: Unable to open '/data/app/~~mDmq1yugp1qhc7X7k4J0Qg==/com.google.android.trichromelibrary_567263637-Y6zvoCX4AWN5rMgnotLwYg==/TrichromeLibrary.dm': No such file or directory
+12-30 15:06:14.368 11259 11259 W aq24.gsetracker: Entry not found
+12-30 15:06:14.389 11259 11259 W aq24.gsetracker: Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+12-30 15:06:14.389 11259 11259 W aq24.gsetracker: Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+12-30 15:06:14.389 11259 11259 W aq24.gsetracker: Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+12-30 15:06:14.389 11259 11259 W aq24.gsetracker: Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-30 15:06:14.389 11259 11259 W aq24.gsetracker: Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-30 15:06:14.426 11294 11294 W ocessService0:0: Unexpected CPU variant for x86: x86_64.
+12-30 15:06:14.426 11294 11294 W ocessService0:0: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 15:06:14.427 11294 11294 E ocessService0:0: Not starting debugger since process cannot load the jdwp agent.
+12-30 15:06:14.452 11259 11307 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-30 15:06:14.455 11294 11294 W SystemServiceRegistry: No service published for: virtualdevice
+12-30 15:06:14.472 11259 11308 E chromium: [ERROR:simple_version_upgrade.cc(152)] Failed to write a new fake index.
+12-30 15:06:14.473 11259 11306 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/com.blaq24.gsetracker/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-30 15:06:14.473 11259 11306 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-30 15:06:14.497 11259 11259 D Capacitor: Starting BridgeActivity
+12-30 15:06:14.506 11327 11327 W webview_service: Unexpected CPU variant for x86: x86_64.
+12-30 15:06:14.506 11327 11327 W webview_service: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 15:06:14.508 11327 11327 E webview_service: Not starting debugger since process cannot load the jdwp agent.
+12-30 15:06:14.514 11259 11259 D Capacitor: Registering plugin instance: CapacitorCookies
+12-30 15:06:14.517 11259 11259 D Capacitor: Registering plugin instance: WebView
+12-30 15:06:14.519 11259 11259 D Capacitor: Registering plugin instance: CapacitorHttp
+12-30 15:06:14.520 11259 11259 D Capacitor: Registering plugin instance: SystemBars
+12-30 15:06:14.522 11259 11259 D Capacitor: Registering plugin instance: GsePrint
+12-30 15:06:14.523 11259 11259 D Capacitor: Registering plugin instance: FileOpener
+12-30 15:06:14.524 11259 11259 D Capacitor: Registering plugin instance: Filesystem
+12-30 15:06:14.526 11259 11259 D Capacitor: Registering plugin instance: Share
+12-30 15:06:14.537 11327 11327 W ziparchive: Unable to open '/data/app/~~mDmq1yugp1qhc7X7k4J0Qg==/com.google.android.trichromelibrary_567263637-Y6zvoCX4AWN5rMgnotLwYg==/TrichromeLibrary.dm': No such file or directory
+12-30 15:06:14.538 11327 11327 W ziparchive: Unable to open '/data/app/~~mDmq1yugp1qhc7X7k4J0Qg==/com.google.android.trichromelibrary_567263637-Y6zvoCX4AWN5rMgnotLwYg==/TrichromeLibrary.dm': No such file or directory
+12-30 15:06:14.538 11327 11327 W webview_service: Entry not found
+12-30 15:06:14.553 11259 11259 W Capacitor: Unable to read file at path public/plugins
+12-30 15:06:14.556 11259 11259 D Capacitor: Loading app at https://localhost
+12-30 15:06:14.563 11259 11314 W cr_media: BLUETOOTH_CONNECT permission is missing.
+12-30 15:06:14.570 11259 11314 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-30 15:06:14.574 11259 11259 D Capacitor: App started
+12-30 15:06:14.575 11294 11315 W SystemServiceRegistry: No service published for: uimode
+12-30 15:06:14.578 11259 11259 D Capacitor: App resumed
+12-30 15:06:14.582 11259 11259 W OpenGLRenderer: Unknown dataspace 0
+12-30 15:06:14.588 11259 11307 D Capacitor: Handling local request: https://localhost/
+12-30 15:06:14.641 11259 11279 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-30 15:06:14.736  5575 11366 W FontLog : Error updating last accessed time for {Google Sans, wdth 100.0, wght 500, ital 0.0, bestEffort false}. [CONTEXT service_id=132 ]
+12-30 15:06:14.736  5575 11366 W FontLog : java.lang.IllegalStateException: Cannot perform this operation because the connection pool has been closed.
+12-30 15:06:14.736  5575 11366 W FontLog : 	at android.database.sqlite.SQLiteConnectionPool.throwIfClosedLocked(SQLiteConnectionPool.java:1096)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at android.database.sqlite.SQLiteConnectionPool.waitForConnection(SQLiteConnectionPool.java:787)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at android.database.sqlite.SQLiteConnectionPool.acquireConnection(SQLiteConnectionPool.java:392)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at android.database.sqlite.SQLiteSession.acquireConnection(SQLiteSession.java:896)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at android.database.sqlite.SQLiteSession.executeForChangedRowCount(SQLiteSession.java:754)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at android.database.sqlite.SQLiteStatement.executeUpdateDelete(SQLiteStatement.java:67)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at android.database.sqlite.SQLiteDatabase.executeSql(SQLiteDatabase.java:2089)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at android.database.sqlite.SQLiteDatabase.execSQL(SQLiteDatabase.java:2066)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at anyn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 15:06:14.736  5575 11366 W FontLog : 	at java.lang.Thread.run(Thread.java:1012)
+12-30 15:06:14.796   519   536 W ziparchive: Unable to open '/data/app/~~BcgHGtlckUvriChsUszWTA==/com.blaq24.gsetracker-dXawlRgdcSE3gTFYseGh2g==/base.dm': No such file or directory
+12-30 15:06:14.816   830   876 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@826dbe9
+12-30 15:06:14.816   519  2520 W InputManager-JNI: Input channel object 'c5b8953 Splash Screen com.blaq24.gsetracker (client)' was disposed without first being removed with the input manager!
+12-30 15:06:14.885  1719  2561 W SearchServiceCore: Abort, client detached.
+12-30 15:06:15.474 11259 11259 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:06:15.476 11259 11259 V Capacitor: callback: 26897780, pluginId: Filesystem, methodName: readdir, methodData: {"path":"","directory":"CACHE"}
+12-30 15:06:15.476 11259 11259 I Capacitor/Console: File:  - Line 349 - Msg: [object Object]
+12-30 15:06:15.477 11259 11259 V Capacitor: callback: 26897781, pluginId: Filesystem, methodName: readFile, methodData: {"path":"gse-shadow.json","directory":"DATA","encoding":"utf8"}
+12-30 15:06:15.510 11259 11259 I Capacitor/Console: File:  - Line 333 - Msg: {"data":"{\"at\":\"2026-12-30T15:06:10.028Z\",\"vault\":\"{\\\"fmt\\\":\\\"gse-vault\\\",\\\"v\\\":1,\\\"id\\\":\\\"XsOJEg4oNeFh1Uic\\\",\\\"app\\\":\\\"\\\",\\\"createdAt\\\":\\\"2026-12-30T14:56:26.848Z\\\",\\\"clean\\\":true,\\\"pw\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"S1TktS2QS/PKxBFbiyL9aw==\\\",\\\"iv\\\":\\\"/6oU0RNwNJ6CJzhh\\\",\\\"ct\\\":\\\"I4iLRM8UMBHYJ1gsiOarK0egkT1o7DRjV3bhWt0bFtKoJ1N34Ho01aPrnrQ8huXD\\\"},\\\"rk\\\":{\\\"iter\\\":600000,\\\"salt\\\":\\\"q757YGUFWC3qpZLZI4zcKQ==\\\",\\\"iv\\\":\\\"J78aGxQVE8Sh0aCh\\\",\\\"ct\\\":\\\"ipqaY2RtNsBrnECXgjePZeEi2n/IfL5+v7D9ckSnu9FPhsmYUu/8Krnw2u0ZRNeV\\\"},\\\"savedAt\\\":\\\"2026-12-30T15:06:09.791Z\\\",\\\"data\\\":{\\\"iv\\\":\\\"993QSSY0RcqzoZfC\\\",\\\"ct\\\":\\\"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
+12-30 15:06:15.519 11259 11259 I Capacitor/Console: File:  - Line 333 - Msg: {"files":[{"name":"WebView","type":"directory","size":4096,"mtime":1798642585831,"ctime":1798642582000,"uri":"file:///data/user/0/com.blaq24.gsetracker/cache/WebView"}]}
+12-30 15:06:15.532  1540  1540 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-30 15:06:15.589  5575  5575 W AutofillChimeraService: Pending fill request while another request in the same session was triggered. [CONTEXT service_id=177 ]
+12-30 15:06:15.664   519   519 E AutofillSession: Error notifying client no fill UI: id=1073741824:262192@1489463699
+12-30 15:06:15.664   519   519 E AutofillSession: android.os.DeadObjectException
+12-30 15:06:15.664   519   519 E AutofillSession: 	at android.os.BinderProxy.transactNative(Native Method)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at android.view.autofill.IAutoFillManagerClient$Stub$Proxy.notifyNoFillUi(IAutoFillManagerClient.java:601)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at com.android.server.autofill.Session.notifyUnavailableToClient(Session.java:4625)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at com.android.server.autofill.Session.processNullResponseLocked(Session.java:4806)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at com.android.server.autofill.Session.onFillRequestSuccess(Session.java:1520)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at com.android.server.autofill.RemoteFillService.lambda$onFillRequest$1(RemoteFillService.java:188)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at com.android.server.autofill.RemoteFillService.$r8$lambda$19HEvsJjzgL9jxc5vm25uSwxehw(RemoteFillService.java:0)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at com.android.server.autofill.RemoteFillService$$ExternalSyntheticLambda4.run(R8$$SyntheticClass:0)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at android.os.Looper.loop(Looper.java:294)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at com.android.server.SystemServer.run(SystemServer.java:970)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at com.android.server.SystemServer.main(SystemServer.java:664)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at java.lang.reflect.Method.invoke(Native Method)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-30 15:06:15.664   519   519 E AutofillSession: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:949)
+12-30 15:06:15.664   519   519 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-30 15:06:15.664   519   519 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-30 15:06:15.704   519  3109 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-30 15:06:22.310   519   548 W ProcessStats: Tracking association SourceState{a2e8182 com.blaq24.gsetracker/10192 BTop #15095} whose proc state 2 is better than process ProcessState{db036dc com.google.android.gms.persistent/10131 pkg=com.google.android.gms} proc state 4 (455 skipped)
+12-30 15:06:22.353  5675 11461 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-30 15:06:22.356  5675 11461 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-30 15:06:22.357  5675 11459 W Vision  : Request for optional module download of ocr failed. Request again.
+12-30 15:06:22.357  5675 11459 W Vision  : Would have logged:
+12-30 15:06:22.357  5675 11459 W Vision  : # dsae@37884fe7
+12-30 15:06:26.520  1540  1540 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-30 15:06:26.562   519  2520 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
+12-30 15:06:26.861   519  2520 W FillRequestEventLogger: Couldn't find packageName: com.google.android.inputmethod.latin
+12-30 15:06:27.497   519  2520 W AutofillManagerServiceImpl: logViewEntered: not logging event because history is null
+12-30 15:06:27.497   519  2520 W PresentationStatsEventLogger: Shouldn't be logging AutofillPresentationEventReported again for same event
+12-30 15:06:27.497   519  2520 W FillRequestEventLogger: FillRequestEventLogger is not empty before starting for a new request
+12-30 15:06:27.498   519  2520 W FillRequestEventLogger: Couldn't find packageName: com.google.android.inputmethod.latin
+12-30 15:06:27.498   519   519 W AutofillInlineSuggestionsRequestSession: Never received an InlineSuggestionsRequest from the IME for 1073741824:65538@1300811520
